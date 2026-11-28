@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio académico de Desarrollo Web I, Univalle Santa Cruz.">
+  <title>DevPortfolio | Desarrollo Web I</title>
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-md container py-3" aria-label="Navegación principal">
+      <a class="navbar-brand fw-bold" href="#inicio"><span class="brand-mark">&lt;/&gt;</span> Dev<span class="accent">Portfolio</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-md-center gap-md-3">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#asignatura">Asignatura</a></li>
+          <li class="nav-item"><a class="nav-link" href="#integrantes">Integrantes</a></li>
+          <li class="nav-item"><button id="tema" class="btn btn-outline-secondary btn-sm theme-button" type="button" aria-pressed="false">Modo claro</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section id="inicio" class="container hero">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <p class="eyebrow"><span class="status-dot"></span> PROYECTO FINAL · DESARROLLO WEB I</p>
+          <h1>De las primeras líneas de código a <span class="gradient-text">nuestros proyectos web.</span></h1>
+          <p class="lead hero-description">Un recorrido por nuestro aprendizaje durante el semestre: prácticas, desafíos y proyectos que construimos con HTML, CSS y JavaScript.</p>
+          <a class="btn btn-accent btn-lg" href="#integrantes">Explorar portafolios <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-quiet btn-lg ms-sm-2" href="#asignatura">Sobre la materia</a>
+          <p class="hero-meta mt-4">Ingeniería en Sistemas <span>·</span> Univalle Santa Cruz <span>·</span> 2026</p>
+        </div>
+        <div class="col-lg-5">
+          <div class="code-window" aria-hidden="true">
+            <div class="code-top"><span class="window-dot red"></span><span class="window-dot yellow"></span><span class="window-dot green"></span><span class="filename">index.html</span></div>
+            <div class="code-body">
+              <div><span class="line-num">01</span> <span class="code-tag">&lt;main&gt;</span></div>
+              <div><span class="line-num">02</span> &nbsp; <span class="code-tag">&lt;h1&gt;</span></div>
+              <div><span class="line-num">03</span> &nbsp;&nbsp;&nbsp; Hola, mundo.</div>
+              <div><span class="line-num">04</span> &nbsp; <span class="code-tag">&lt;/h1&gt;</span></div>
+              <div><span class="line-num">05</span> &nbsp; <span class="code-tag">&lt;p&gt;</span><span class="code-string">Aprender creando.</span><span class="code-tag">&lt;/p&gt;</span></div>
+              <div><span class="line-num">06</span> <span class="code-tag">&lt;/main&gt;</span></div>
+            </div>
+            <div class="code-bottom"><span>● HTML</span><span>Proyecto académico</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="asignatura" class="section-band">
+      <div class="container py-5">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <p class="eyebrow">01 / LA ASIGNATURA</p>
+            <h2>Aprender haciendo.</h2>
+            <p class="muted-copy mb-0">Desarrollo Web I nos permitió aprender a estructurar sitios, diseñar interfaces adaptables, incorporar interactividad y trabajar de forma colaborativa con control de versiones.</p>
+          </div>
+          <div class="col-lg-6">
+            <div class="row row-cols-2 g-3">
+              <div class="col"><div class="tech"><span class="tech-icon html-color">&lt;/&gt;</span><div><strong>HTML</strong><small>Estructura</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon css-color">#</span><div><strong>CSS</strong><small>Diseño visual</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon js-color">JS</span><div><strong>JavaScript</strong><small>Interactividad</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon git-color">G</span><div><strong>Git / GitHub</strong><small>Colaboración</small></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="integrantes" class="container team-section">
+      <p class="eyebrow">02 / EL EQUIPO</p>
+      <h2>Dos estudiantes, un proyecto.</h2>
+      <p class="muted-copy mb-4">Cada portafolio reúne el trabajo individual realizado durante la materia.</p>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <article class="profile-card h-100">
+            <div class="d-flex align-items-center gap-3 mb-4"><div class="avatar avatar-one" aria-hidden="true">AY</div><div><p class="profile-label mb-1">ESTUDIANTE 01</p><h3 class="mb-1">Alejandro Yabeta</h3><p class="muted-copy mb-0">Ingeniería en Sistemas</p></div></div>
+            <p class="muted-copy">Prácticas y proyectos desarrollados a lo largo del semestre, desde HTML hasta JavaScript.</p>
+            <a class="profile-link" href="estudiante1/index.html">Ver mi portafolio <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <div class="col-md-6">
+          <article class="profile-card h-100">
+            <div class="d-flex align-items-center gap-3 mb-4"><div class="avatar avatar-two" aria-hidden="true">E2</div><div><p class="profile-label mb-1">ESTUDIANTE 02</p><h3 class="mb-1">Josue Carlos Soliz</h3><p class="muted-copy mb-0">Ingeniería en Sistemas</p></div></div>
+            <p class="muted-copy">Prácticas, actividades y proyectos individuales realizados durante Desarrollo Web I.</p>
+            <a class="profile-link" href="estudiante2/index.html">Ver mi portafolio <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container d-flex flex-column flex-sm-row justify-content-between gap-2 py-4"><span>© 2026 DevPortfolio · Univalle Santa Cruz</span><span>Desarrollo Web I · Proyecto final</span></div></footer>
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

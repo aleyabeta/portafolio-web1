@@ -4,7 +4,7 @@ Portafolio académico grupal de Ingeniería en Sistemas, Univalle Santa Cruz, 20
 
 ## Integrantes
 - Alejandro Yabeta — estudiante 1.
-- Nombre del compañero — estudiante 2 (pendiente de reemplazar).
+- Josue Soliz — estudiante 2.
 
 ## Tecnologías
 HTML5, CSS3, JavaScript y Bootstrap 5.3.6 (archivos locales). Git y GitHub para el control de versiones.

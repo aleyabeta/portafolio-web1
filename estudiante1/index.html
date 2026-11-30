@@ -3,17 +3,101 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portafolio de Alejandro Yabeta | DevPortfolio</title>
+  <meta name="description" content="Portafolio individual de Alejandro Yabeta para Desarrollo Web I.">
+  <title>Alejandro Yabeta | DevPortfolio</title>
   <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="portafolio.css">
 </head>
 <body>
-  <main class="container placeholder-section">
-    <p class="eyebrow">ESTUDIANTE 01 · DESARROLLO WEB I</p>
-    <h1>Alejandro Yabeta</h1>
-    <p class="muted-copy">Portafolio individual en construcción. Las actividades se incorporarán en los próximos sprints.</p>
-    <div><a class="btn btn-accent" href="../index.html#integrantes">Volver al inicio</a></div>
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-md container py-3" aria-label="Navegación principal">
+      <a class="navbar-brand fw-bold" href="../index.html"><span class="brand-mark">&lt;/&gt;</span> Dev<span class="accent">Portfolio</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-md-center gap-md-3">
+          <li class="nav-item"><a class="nav-link" href="../index.html#integrantes">Inicio grupal</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#actividades">Actividades</a></li>
+          <li class="nav-item"><button id="tema" class="btn btn-outline-secondary btn-sm theme-button" type="button" aria-pressed="false">Modo claro</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section id="inicio" class="container individual-hero">
+      <a class="profile-link back-link" href="../index.html#integrantes">← Volver al portafolio grupal</a>
+      <div class="row align-items-center g-4 g-lg-5 mt-1">
+        <div class="col-lg-8">
+          <p class="eyebrow"><span class="status-dot"></span> ESTUDIANTE 01 · PORTAFOLIO INDIVIDUAL</p>
+          <h1>Alejandro <span class="gradient-text">Yabeta.</span></h1>
+          <p class="lead hero-description">Mi recorrido de aprendizaje en el desarrollo web: desde las primeras estructuras HTML hasta la creación de sitios interactivos.</p>
+          <a href="#actividades" class="btn btn-accent btn-lg">Explorar mis actividades ↓</a>
+          <a href="#sobre-mi" class="btn btn-quiet btn-lg">Sobre mí</a>
+          <p class="hero-meta mt-4 mb-0">Ingeniería en Sistemas · Univalle Santa Cruz · 2026</p>
+        </div>
+        <div class="col-lg-4">
+          <div class="identity-panel text-center">
+            <div class="identity-avatar mx-auto" aria-hidden="true">AY</div>
+            <p class="eyebrow mt-4 mb-2">DESARROLLO WEB I</p>
+            <h2 class="h5 mb-2">Estudiante de Sistemas</h2>
+            <p class="muted-copy mb-0">Aprender, practicar y construir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="sobre-mi" class="section-band">
+      <div class="container py-5">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <p class="eyebrow">01 / SOBRE MÍ</p>
+            <h2>Aprender creando.</h2>
+            <p class="muted-copy mb-0">Soy estudiante de Ingeniería en Sistemas. Este portafolio está dedicado a las actividades de Desarrollo Web I y reúne mi proceso de aprendizaje sobre estructura, diseño, interactividad y trabajo colaborativo.</p>
+          </div>
+          <div class="col-lg-6">
+            <div class="row row-cols-2 g-3">
+              <div class="col"><div class="tech"><span class="tech-icon html-color">&lt;/&gt;</span><div><strong>HTML</strong><small>Estructura</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon css-color">#</span><div><strong>CSS</strong><small>Diseño</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon js-color">JS</span><div><strong>JavaScript</strong><small>Interactividad</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon git-color">G</span><div><strong>Git / GitHub</strong><small>Versiones</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon git-color">B</span><div><strong>Bootstrap</strong><small>Diseño adaptable</small></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="actividades" class="container activities-section">
+      <p class="eyebrow">02 / MI TRABAJO</p>
+      <h2>Mis actividades.</h2>
+      <p class="muted-copy">Explorá las prácticas por tecnología o buscá por título. Las evidencias y vistas previas se incorporarán en el siguiente sprint.</p>
+      <div class="activity-toolbar">
+        <div class="filters" role="group" aria-label="Filtrar por tecnología">
+          <button type="button" class="filter-button active" data-filter="todas" aria-pressed="true">Todas</button>
+          <button type="button" class="filter-button" data-filter="HTML" aria-pressed="false">HTML</button>
+          <button type="button" class="filter-button" data-filter="CSS" aria-pressed="false">CSS</button>
+          <button type="button" class="filter-button" data-filter="Bootstrap" aria-pressed="false">Bootstrap</button>
+          <button type="button" class="filter-button" data-filter="JavaScript" aria-pressed="false">JavaScript</button>
+          <button type="button" class="filter-button" data-filter="Git" aria-pressed="false">Git / GitHub</button>
+        </div>
+        <div class="search-wrap">
+          <label class="visually-hidden" for="buscar">Buscar actividades</label>
+          <input class="form-control" id="buscar" type="search" placeholder="Buscar actividades..." autocomplete="off">
+        </div>
+      </div>
+      <p class="results-label" id="resultados" role="status" aria-live="polite"></p>
+      <div id="lista-actividades" class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4"></div>
+      <noscript><p class="muted-copy">Activá JavaScript para visualizar el catálogo de actividades.</p></noscript>
+      <div id="sin-resultados" class="empty-state" hidden>
+        <h3 class="h5">No se encontraron actividades.</h3>
+        <p class="muted-copy">Probá con otra palabra o restablecé los filtros.</p>
+        <button id="limpiar" type="button" class="btn btn-quiet">Ver todas</button>
+      </div>
+    </section>
   </main>
+  <footer class="site-footer"><div class="container d-flex flex-column flex-sm-row justify-content-between gap-2 py-4"><span>© 2026 DevPortfolio · Alejandro Yabeta</span><a class="profile-link" href="../index.html#integrantes">Portafolio grupal ↑</a></div></footer>
+  <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="../js/script.js"></script>
+  <script src="actividades.js"></script>
+  <script src="portafolio.js"></script>
 </body>
 </html>

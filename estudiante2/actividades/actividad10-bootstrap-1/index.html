@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Bootstrap 1: botones, cards y modales</title>
+
+    <!-- Bootstrap CSS (local) -->
+    <link href="../../../bootstrap/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <style>
+        .estudiante {
+            background-color: red;
+            color: white;
+            padding: 5px;
+        }
+
+        .alboton {
+            background-color: #6495ed;
+            color: white;
+            border: 1px solid #4169e1;
+            padding: 8px 15px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Hello, world!</h1>
+
+    <h3 class="estudiante">Grupo c - Josue Carlos Soliz Mamani</h3>
+
+    <!-- BOTONES -->
+
+    <button class="alboton">
+        Boton sin bootstrap
+    </button>
+
+    <button class="btn btn-primary">
+        Boton con bootstrap
+    </button>
+
+    <button class="btn btn-secondary">
+        Boton 2 con bootstrap
+    </button>
+
+    <br><br>
+
+    <button type="button" class="btn btn-success">
+        Success
+    </button>
+
+    <button type="button" class="btn btn-danger">
+        Danger
+    </button>
+
+    <button type="button" class="btn btn-warning">
+        Warning
+    </button>
+
+    <button type="button" class="btn btn-info">
+        Info
+    </button>
+
+    <button type="button" class="btn btn-light">
+        Light
+    </button>
+
+    <button type="button" class="btn btn-dark">
+        Dark
+    </button>
+
+    <br><br>
+
+    <button type="button" class="btn btn-link">
+        Link
+    </button>
+
+    <hr>
+
+
+    <!-- CARDS -->
+
+    <h2 class="text-center">
+        Tecnología
+    </h2>
+
+    <div class="container mt-4">
+
+        <div class="row">
+
+
+            <!-- CARD 1 -->
+
+            <div class="col-md-6 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="img/desarrollo-web.jpg"
+                        class="card-img-top"
+                        alt="Desarrollo Web">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Desarrollo Web
+                        </h5>
+
+                        <p class="card-text">
+                            El desarrollo web permite crear sitios y
+                            aplicaciones que funcionan en Internet.
+                            Se utilizan tecnologías como HTML, CSS
+                            y JavaScript para crear páginas modernas
+                            e interactivas.
+                        </p>
+
+                        <button type="button"
+                            class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalWeb">
+
+                            Ver información
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+
+            <div class="col-md-6 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="img/inteligencia-artificial.jpg"
+                        class="card-img-top"
+                        alt="Tecnología">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Inteligencia Artificial
+                        </h5>
+
+                        <p class="card-text">
+                            La inteligencia artificial permite desarrollar
+                            sistemas capaces de analizar información,
+                            reconocer patrones y realizar tareas que
+                            normalmente requieren inteligencia humana.
+                        </p>
+
+                        <button type="button"
+                            class="btn btn-success"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalIA">
+
+                            Ver información
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- MODAL 1 -->
+
+    <div class="modal fade"
+        id="modalWeb"
+        tabindex="-1"
+        aria-labelledby="modalWebLabel"
+        aria-hidden="true">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title"
+                        id="modalWebLabel">
+
+                        Desarrollo Web
+
+                    </h5>
+
+                    <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    Bootstrap es un framework frontend popular para 
+                    desarrollar sitios web responsivos y orientados a 
+                    dispositivos móviles.
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+
+                        Cerrar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- MODAL 2 -->
+
+    <div class="modal fade"
+        id="modalIA"
+        tabindex="-1"
+        aria-labelledby="modalIALabel"
+        aria-hidden="true">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title"
+                        id="modalIALabel">
+
+                        Inteligencia Artificial
+
+                    </h5>
+
+                    <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    Los componentes de Bootstrap son elementos 
+                    reutilizables como botones, cards, 
+                    modales, navbars, alertas y otros componentes de interfaz.
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+
+                        Cerrar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Bootstrap JavaScript (local) -->
+
+    <script src="../../../bootstrap/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>

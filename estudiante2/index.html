@@ -3,17 +3,474 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portafolio de Nombre del compañero | DevPortfolio</title>
+  <meta name="description" content="Portafolio individual de Josue Carlos Soliz para Desarrollo Web I.">
+  <title>Josue Carlos Soliz | DevPortfolio</title>
   <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="portafolio.css">
 </head>
 <body>
-  <main class="container placeholder-section">
-    <p class="eyebrow">JOSUE CUARLOS SOLIZ · DESARROLLO WEB I</p>
-    <h1>Josue Carlos Soliz</h1>
-    <p class="muted-copy">Portafolio individual en construcción. Las actividades se incorporarán en los próximos sprints.</p>
-    <div><a class="btn btn-accent" href="../index.html#integrantes">Volver al inicio</a></div>
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-md container py-3" aria-label="Navegación principal">
+      <a class="navbar-brand fw-bold" href="../index.html"><span class="brand-mark">&lt;/&gt;</span> Dev<span class="accent">Portfolio</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-md-center gap-md-3">
+          <li class="nav-item"><a class="nav-link" href="../index.html#integrantes">Inicio grupal</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#unidad-1">Unidad 1</a></li>
+          <li class="nav-item"><a class="nav-link" href="#unidad-2">Unidad 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="#unidad-3">Unidad 3</a></li>
+          <li class="nav-item"><a class="nav-link" href="#unidad-4">Unidad 4</a></li>
+          <li class="nav-item"><a class="nav-link" href="#unidad-5">Unidad 5</a></li>
+          <li class="nav-item"><button id="tema" class="btn btn-outline-secondary btn-sm theme-button" type="button" aria-pressed="false">Modo claro</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section id="inicio" class="container individual-hero">
+      <a class="profile-link back-link" href="../index.html#integrantes">← Volver al portafolio grupal</a>
+      <div class="row align-items-center g-4 g-lg-5 mt-1">
+        <div class="col-lg-8">
+          <p class="eyebrow"><span class="status-dot"></span> ESTUDIANTE 02 · PORTAFOLIO INDIVIDUAL</p>
+          <h1>Josue Carlos <span class="gradient-text">Soliz.</span></h1>
+          <p class="lead hero-description">Mi recorrido por Desarrollo Web I: desde los fundamentos de Internet, el hosting y los servidores, hasta páginas con HTML, CSS, Bootstrap y JavaScript, versionadas y compartidas con Git y GitHub.</p>
+          <a href="#actividades" class="btn btn-accent btn-lg">Ver mis actividades ↓</a>
+          <a href="#sobre-mi" class="btn btn-quiet btn-lg">Sobre mí</a>
+          <p class="hero-meta mt-4 mb-0">Ingeniería de Sistemas Informáticos · Univalle Santa Cruz · 2026</p>
+        </div>
+        <div class="col-lg-4">
+          <div class="identity-panel text-center">
+            <div class="identity-avatar mx-auto" aria-hidden="true">JS</div>
+            <p class="eyebrow mt-4 mb-2">DESARROLLO WEB I</p>
+            <h2 class="h5 mb-2">Estudiante de Sistemas</h2>
+            <p class="muted-copy mb-0">Docente: Edwin Aguilar Verduguez</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section-band">
+      <div class="container py-5">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <p class="eyebrow">01 / SOBRE MÍ</p>
+            <h2>Entender cómo funciona la web.</h2>
+            <p class="muted-copy mb-0">Soy estudiante de Ingeniería de Sistemas Informáticos. En este portafolio reúno, organizadas por unidad, las tareas que realicé en Desarrollo Web I: informes, presentaciones, infografías, cuestionarios y prácticas de HTML, CSS, Bootstrap, JavaScript y Git.</p>
+          </div>
+          <div class="col-lg-6">
+            <div class="row row-cols-2 g-3">
+              <div class="col"><div class="tech"><span class="tech-icon html-color">www</span><div><strong>Internet y web</strong><small>IP, DNS y navegadores</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon git-color">☁</span><div><strong>Hosting y servidores</strong><small>VPS, dedicado, correo…</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon html-color">&lt;/&gt;</span><div><strong>HTML y CSS</strong><small>Formularios, cajas y color</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon git-color">B</span><div><strong>Bootstrap</strong><small>Grillas y componentes</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon js-color">JS</span><div><strong>JavaScript</strong><small>DOM y APIs</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon git-color">G</span><div><strong>Git / GitHub</strong><small>Ramas y pull requests</small></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="actividades" class="container units-section">
+      <p class="eyebrow">02 / MI TRABAJO</p>
+      <h2>Mis actividades.</h2>
+      <p class="muted-copy">Cada tarjeta muestra una captura del trabajo. Con “Vista previa” se abre la actividad completa: las páginas web se ven funcionando y los documentos se pueden leer en el navegador o descargar.</p>
+
+      <div class="activity-toolbar">
+        <div class="filters" role="group" aria-label="Filtrar por unidad">
+          <button type="button" class="filter-button active" data-filter="todas" aria-pressed="true">Todas</button>
+          <button type="button" class="filter-button" data-filter="1" aria-pressed="false">Unidad 1</button>
+          <button type="button" class="filter-button" data-filter="2" aria-pressed="false">Unidad 2</button>
+          <button type="button" class="filter-button" data-filter="3" aria-pressed="false">Unidad 3</button>
+          <button type="button" class="filter-button" data-filter="4" aria-pressed="false">Unidad 4</button>
+          <button type="button" class="filter-button" data-filter="5" aria-pressed="false">Unidad 5</button>
+        </div>
+        <div class="search-wrap">
+          <label class="visually-hidden" for="buscar">Buscar actividades</label>
+          <input class="form-control" id="buscar" type="search" placeholder="Buscar actividades..." autocomplete="off">
+        </div>
+      </div>
+      <p class="results-label" id="resultados" role="status" aria-live="polite"></p>
+
+      <div id="unidad-1" class="unit-block" data-unidad="1">
+        <div class="unit-header">
+          <div>
+            <span class="unit-badge">UNIDAD 1</span>
+            <h3>Internet, hosting y servidores</h3>
+          </div>
+          <span class="unit-count" data-total>4 actividades</span>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col activity-item" data-unidad="1">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad01-internet-y-web/img/captura.png" alt="Primera página del documento Internet y Web" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Documento Word</span><span class="activity-number">01</span></div>
+                <h4>Internet y Web</h4>
+                <p class="muted-copy">Páginas web, sistemas web y navegadores: cómo un dominio se traduce a una dirección IP mediante DNS, ejemplos de sistemas web y los distintos tipos de páginas.</p>
+                <ul class="activity-topics"><li>Direcciones IP</li><li>DNS y nslookup</li><li>Sistemas web</li><li>Tipos de páginas</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad01-internet-y-web/index.html">Vista previa ↗</a>
+                  <a class="btn btn-quiet btn-sm" href="actividades/actividad01-internet-y-web/archivos/internet-y-web.docx" download>Descargar .docx</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="1">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad02-tipos-de-hosting/img/captura.png" alt="Infografía sobre el hosting dedicado" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">2 PDF · Informe e infografía</span><span class="activity-number">02</span></div>
+                <h4>Tipos de hosting</h4>
+                <p class="muted-copy">Informe grupal que compara el hosting dedicado y el VPS (funcionamiento, características, ventajas y desventajas), acompañado de una infografía sobre el hosting dedicado.</p>
+                <ul class="activity-topics"><li>Hosting dedicado</li><li>VPS</li><li>Ventajas y desventajas</li><li>Proveedores</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad02-tipos-de-hosting/index.html">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="1">
+            <article class="activity-card">
+              <div class="activity-media landscape"><img src="actividades/actividad03-tipos-de-servidores/img/captura.png" alt="Primera diapositiva de la presentación Servidor de Correo" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Presentación PowerPoint</span><span class="activity-number">03</span></div>
+                <h4>Tipos de servidores</h4>
+                <p class="muted-copy">Presentación grupal sobre el servidor de correo electrónico: qué es, cómo envía y entrega los mensajes mediante un MTA y cómo usa los registros MX del DNS.</p>
+                <ul class="activity-topics"><li>Servidor de correo</li><li>MTA</li><li>Registros MX</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad03-tipos-de-servidores/index.html">Vista previa ↗</a>
+                  <a class="btn btn-quiet btn-sm" href="actividades/actividad03-tipos-de-servidores/archivos/tipos-de-servidores.pptx" download>Descargar .pptx</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="1">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad04-resolucion-de-cuestionarios/img/captura.png" alt="Primera página de la resolución de cuestionarios" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">PDF</span><span class="activity-number">04</span></div>
+                <h4>Resolución de cuestionarios</h4>
+                <p class="muted-copy">Respuestas a los cuestionarios de la unidad sobre los distintos tipos de servidores y servicios de red.</p>
+                <ul class="activity-topics"><li>Autenticación</li><li>Virtualización</li><li>VPN</li><li>Proxy</li><li>Correo</li><li>Clúster</li><li>Almacenamiento</li><li>DHCP</li><li>Base de datos</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad04-resolucion-de-cuestionarios/index.html">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div id="unidad-2" class="unit-block" data-unidad="2">
+        <div class="unit-header">
+          <div>
+            <span class="unit-badge">UNIDAD 2</span>
+            <h3>HTML y CSS</h3>
+          </div>
+          <span class="unit-count" data-total>5 actividades</span>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col activity-item" data-unidad="2">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad05-tablas-formularios/img/captura.png" alt="Captura de la práctica de tablas y formularios" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Página web · HTML</span><span class="activity-number">05</span></div>
+                <h4>Práctica table-forms</h4>
+                <p class="muted-copy">Objetivo: aprender a crear tablas y formularios en HTML. Se armó una tabla que combina celdas con <code>colspan</code> y <code>rowspan</code>, un formulario con campos de texto, área de texto y lista desplegable, y una tabla que muestra y explica cada tipo de <code>input</code>.</p>
+                <ul class="activity-topics"><li>table</li><li>colspan / rowspan</li><li>form</li><li>Tipos de input</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad05-tablas-formularios/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="2">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad06-css-style/img/captura.png" alt="Captura de la práctica CSS y style" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Página web · CSS</span><span class="activity-number">06</span></div>
+                <h4>CSS y style</h4>
+                <p class="muted-copy">Objetivo: aplicar estilos con CSS de dos formas: en línea con el atributo <code>style</code> e internos con la etiqueta <code>&lt;style&gt;</code>. Se usaron selectores de etiqueta, de <code>id</code> y de clase para dar color a chistes de informática y a tablas.</p>
+                <ul class="activity-topics"><li>Atributo style</li><li>Etiqueta &lt;style&gt;</li><li>Selectores id y clase</li><li>color / background-color</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad06-css-style/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="2">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad07-css-archivo-externo/img/captura.png" alt="Captura de la práctica de CSS con archivo externo" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Página web · CSS</span><span class="activity-number">07</span></div>
+                <h4>CSS práctica: archivo externo y más reglas</h4>
+                <p class="muted-copy">Objetivo: separar el diseño del contenido con una hoja de estilos externa enlazada mediante <code>&lt;link&gt;</code>. Se aplicaron más reglas de texto: familia de fuente, tamaño, estilo y peso, en una ficha biográfica.</p>
+                <ul class="activity-topics"><li>&lt;link&gt;</li><li>Archivo .css</li><li>font-family</li><li>font-size / font-style / font-weight</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad07-css-archivo-externo/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="2">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad08-modelo-de-cajas/img/captura.png" alt="Captura de los ejemplos del modelo de cajas" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Página web · CSS</span><span class="activity-number">08</span></div>
+                <h4>Modelo de cajas: ejemplos</h4>
+                <p class="muted-copy">Objetivo: entender el modelo de cajas de CSS. Se crearon cajas con <code>margin</code>, <code>padding</code>, <code>border</code>, ancho y alto, y se compararon las posiciones <code>relative</code> y <code>absolute</code>.</p>
+                <ul class="activity-topics"><li>margin</li><li>padding</li><li>border</li><li>position</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad08-modelo-de-cajas/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="2">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad09-actividad-programada/img/captura.png" alt="Captura de la actividad programada fuera de horario" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Investigación + 3 páginas web</span><span class="activity-number">09</span></div>
+                <h4>Actividad programada fuera de horario</h4>
+                <p class="muted-copy">Objetivo: investigar cómo el color, la tipografía y la iconografía mejoran una interfaz. Incluye un documento de investigación y tres páginas de ejemplo hechas con HTML y CSS.</p>
+                <ul class="activity-topics"><li>Color</li><li>Tipografía</li><li>Iconografía</li><li>Font Awesome</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad09-actividad-programada/index.html">Vista previa ↗</a>
+                  <a class="btn btn-quiet btn-sm" href="actividades/actividad09-actividad-programada/archivos/investigacion-color-tipografia-iconografia.docx" download>Descargar .docx</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div id="unidad-3" class="unit-block" data-unidad="3">
+        <div class="unit-header">
+          <div>
+            <span class="unit-badge">UNIDAD 3</span>
+            <h3>Bootstrap</h3>
+          </div>
+          <span class="unit-count" data-total>4 actividades</span>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col activity-item" data-unidad="3">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad10-bootstrap-1/img/captura.png" alt="Captura de la práctica Bootstrap 1" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Página web · Bootstrap</span><span class="activity-number">10</span></div>
+                <h4>Bootstrap 1</h4>
+                <p class="muted-copy">Objetivo: dar los primeros pasos con Bootstrap. Se comparó un botón hecho con CSS propio frente a los botones de Bootstrap (<code>btn-primary</code>, <code>btn-success</code>…) y se crearon cards de tecnología que abren ventanas modales con más información.</p>
+                <ul class="activity-topics"><li>Botones</li><li>Cards</li><li>Modales</li><li>Grid</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad10-bootstrap-1/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="3">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad11-bootstrap-2/img/captura.png" alt="Captura de la práctica Bootstrap 2 con grillas" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Página web · Bootstrap</span><span class="activity-number">11</span></div>
+                <h4>Bootstrap 2</h4>
+                <p class="muted-copy">Objetivo: entender el sistema de grillas de 12 columnas. Se distribuyeron columnas de distintos anchos con <code>container</code>, <code>row</code> y <code>col-*</code>, y con ellas se maquetó un blog con imágenes adaptables (<code>img-fluid</code>).</p>
+                <ul class="activity-topics"><li>container / row / col</li><li>12 columnas</li><li>Maqueta de blog</li><li>img-fluid</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad11-bootstrap-2/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="3">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad12-bootstrap-en-local-ia/img/captura.png" alt="Captura del sitio Café Aroma con carrusel" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Sitio web · Bootstrap local</span><span class="activity-number">12</span></div>
+                <h4>Bootstrap en local-IA</h4>
+                <p class="muted-copy">Objetivo: trabajar con Bootstrap descargado en el proyecto, sin depender de un CDN, y con apoyo de IA. Se construyó el sitio de una cafetería con navbar, carrusel, sección "Sobre nosotros", cards de servicios y formulario de contacto.</p>
+                <ul class="activity-topics"><li>Bootstrap local</li><li>Navbar</li><li>Carrusel</li><li>Cards</li><li>Formulario</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad12-bootstrap-en-local-ia/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="3">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad13-bootstrap-examples/img/captura.png" alt="Captura de la carta de bebidas de Café Aroma" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Sitio web · Bootstrap</span><span class="activity-number">13</span></div>
+                <h4>Bootstrap examples</h4>
+                <p class="muted-copy">Objetivo: adaptar una plantilla de los ejemplos oficiales de Bootstrap a un proyecto propio. Se creó la carta de bebidas de la cafetería con cards e imágenes, una navbar desplegable y un selector de modo claro y oscuro.</p>
+                <ul class="activity-topics"><li>Ejemplos oficiales</li><li>Cards</li><li>Dropdown</li><li>Modo claro / oscuro</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad13-bootstrap-examples/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div id="unidad-4" class="unit-block" data-unidad="4">
+        <div class="unit-header">
+          <div>
+            <span class="unit-badge">UNIDAD 4</span>
+            <h3>JavaScript</h3>
+          </div>
+          <span class="unit-count" data-total>3 actividades</span>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col activity-item" data-unidad="4">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad14-netacad-javascript/img/captura.png" alt="Captura de las evidencias del curso JavaScript Essentials de NetAcad" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Curso en línea · Cisco NetAcad</span><span class="activity-number">14</span></div>
+                <h4>NetAcad - JavaScript</h4>
+                <p class="muted-copy">Objetivo: aprender los fundamentos de JavaScript con el curso <em>JavaScript Essentials</em>. Se completaron los módulos 1 y 2 (introducción a la programación, variables, tipos de datos y conversión de tipos) y se aprobaron sus pruebas con 86% y 96%.</p>
+                <ul class="activity-topics"><li>JavaScript Essentials</li><li>Variables</li><li>Tipos de datos</li><li>Módulo 1: 86%</li><li>Módulo 2: 96%</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad14-netacad-javascript/index.html">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="4">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad15-manipulando-el-dom/img/captura.png" alt="Captura del sitio de perfil profesional que manipula el DOM" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Sitio web + informe</span><span class="activity-number">15</span></div>
+                <h4>Manipulando el DOM</h4>
+                <p class="muted-copy">Objetivo: modificar una página con JavaScript a través del DOM. Se desarrolló un sitio de perfil profesional de seis páginas que cambia contenido, estilos, clases y atributos, responde a eventos y crea o elimina elementos, más un informe que explica cada técnica.</p>
+                <ul class="activity-topics"><li>DOM</li><li>Eventos</li><li>classList</li><li>Atributos</li><li>Crear elementos</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad15-manipulando-el-dom/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                  <a class="btn btn-quiet btn-sm" href="actividades/actividad15-manipulando-el-dom/archivos/informe-manipulando-el-dom.pdf" target="_blank" rel="noopener">Ver informe</a>
+                  <a class="btn btn-quiet btn-sm" href="actividades/actividad15-manipulando-el-dom/archivos/informe-manipulando-el-dom.docx" download>Descargar .docx</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="4">
+            <article class="activity-card">
+              <div class="activity-media landscape"><img src="actividades/actividad16-mapas-mentales-consumo-de-apis/img/captura.jpg" alt="Mapa mental dibujado a mano sobre el consumo de APIs REST" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">PDF · Mapa mental</span><span class="activity-number">16</span></div>
+                <h4>Mapas mentales - Consumo de APIs</h4>
+                <p class="muted-copy">Objetivo: organizar los conceptos para consumir una API REST desde JavaScript. El mapa mental, hecho a mano, explica qué es una API REST, el ciclo request/response, JSON, <code>fetch</code> con <code>async</code>/<code>await</code>, los métodos HTTP y los códigos de estado.</p>
+                <ul class="activity-topics"><li>API REST</li><li>JSON</li><li>fetch / async / await</li><li>Métodos HTTP</li><li>Códigos de estado</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad16-mapas-mentales-consumo-de-apis/index.html">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div id="unidad-5" class="unit-block" data-unidad="5">
+        <div class="unit-header">
+          <div>
+            <span class="unit-badge">UNIDAD 5</span>
+            <h3>Git, GitHub y trabajo colaborativo</h3>
+          </div>
+          <span class="unit-count" data-total>4 actividades</span>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col activity-item" data-unidad="5">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad17-repositorio-en-github/img/captura.png" alt="Captura de la guía interactiva de Git y GitHub" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Sitio web · Repositorio GitHub</span><span class="activity-number">17</span></div>
+                <h4>Repositorio en Github</h4>
+                <p class="muted-copy">Objetivo: crear un repositorio propio en GitHub y subir un proyecto con commits. Se publicó una guía interactiva de Git y GitHub con buscador de comandos, filtros por categoría, favoritos, botón para copiar, tema claro/oscuro y un mini cuestionario.</p>
+                <ul class="activity-topics"><li>git init / add / commit</li><li>git push</li><li>Repositorio remoto</li><li>README.md</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad17-repositorio-en-github/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                  <a class="btn btn-quiet btn-sm" href="https://github.com/JOSHUAUwU92/Guia-git-githab.solizjosue" target="_blank" rel="noopener">Ver repositorio ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="5">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad18-trabajo-colaborativo/img/captura.png" alt="Captura del sitio VidaPlus" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Sitio web · Trabajo en equipo</span><span class="activity-number">18</span></div>
+                <h4>Trabajo colaborativo</h4>
+                <p class="muted-copy">Objetivo: trabajar en equipo sobre un mismo repositorio usando ramas y pull requests. En el sitio VidaPlus, cada estudiante desarrolló un servicio en su propia rama. Mi parte fue la página de asesoramiento nutricional (rama <code>feat/servicio2</code>), integrada a <code>main</code> mediante el pull request #2.</p>
+                <ul class="activity-topics"><li>Ramas</li><li>Pull request</li><li>Merge</li><li>Trabajo en equipo</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad18-trabajo-colaborativo/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                  <a class="btn btn-quiet btn-sm" href="https://github.com/aleyabeta/VidaPlus" target="_blank" rel="noopener">Ver repositorio ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="5">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad19-alternativas/img/captura.png" alt="Índice de la investigación Alternativas a Git y GitHub" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Documento Word · Investigación</span><span class="activity-number">19</span></div>
+                <h4>Alternativas</h4>
+                <p class="muted-copy">Objetivo: conocer otras opciones además de Git y GitHub. Se investigaron seis sistemas de control de versiones (Mercurial, Bazaar, Fossil, SVN, Perforce y TFVC) y seis plataformas de alojamiento (GitLab, Bitbucket, Codeberg, Gitea, Forgejo y GitLab CE), con sus ventajas y limitaciones.</p>
+                <ul class="activity-topics"><li>Control de versiones</li><li>Distribuidos / centralizados</li><li>GitLab</li><li>Bitbucket</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad19-alternativas/index.html">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="5">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad20-netacad-final/img/captura.png" alt="Captura del examen final de NetAcad aprobado con 93 por ciento" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Curso en línea · Cisco NetAcad</span><span class="activity-number">20</span></div>
+                <h4>NetAcad final</h4>
+                <p class="muted-copy">Objetivo: terminar el curso <em>JavaScript Essentials</em> de Cisco Networking Academy, que continúa la actividad 14. Se completaron la encuesta de fin de curso y el examen final, aprobado con 93%.</p>
+                <ul class="activity-topics"><li>Examen final: 93%</li><li>JavaScript Essentials</li><li>Curso completado</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad20-netacad-final/index.html">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div id="sin-resultados" class="empty-state" hidden>
+        <h3 class="h5">No se encontraron actividades.</h3>
+        <p class="muted-copy">Prueba con otra palabra o muestra todas las unidades.</p>
+        <button id="limpiar" type="button" class="btn btn-quiet">Ver todas</button>
+      </div>
+    </section>
   </main>
+  <footer class="site-footer"><div class="container d-flex flex-column flex-sm-row justify-content-between gap-2 py-4"><span>© 2026 DevPortfolio · Josue Carlos Soliz</span><a class="profile-link" href="../index.html#integrantes">Portafolio grupal ↑</a></div></footer>
+  <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="../js/script.js"></script>
+  <script src="portafolio.js"></script>
 </body>
 </html>

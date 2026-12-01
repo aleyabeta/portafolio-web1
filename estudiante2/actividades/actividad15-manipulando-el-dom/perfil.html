@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Mendoza | Perfil profesional</title>
+  <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-person-badge"></i> Ana Mendoza</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" 
+      aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Datos personales</a></li>
+          <li class="nav-item"><a class="nav-link" href="perfil.html">Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="experiencia.html">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="formacion.html">Formación</a></li>
+          <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="referencias.html">Referencias</a></li>
+        </ul>
+        <button id="btnTema" class="btn btn-sm btn-outline-light ms-lg-3"><i class="bi bi-moon"></i> Oscuro</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <!-- ===== RESUMEN (texto + controles de tamaño de fuente) ===== -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+      <h1 class="titulo-seccion mb-0">Perfil profesional</h1>
+      <div class="btn-group" role="group" aria-label="Tamaño de texto">
+        <button id="btnMenos" class="btn btn-outline-primary">A−</button>
+        <button id="btnNormal" class="btn btn-outline-primary">A</button>
+        <button id="btnMas" class="btn btn-outline-primary">A+</button>
+      </div>
+    </div>
+
+    <article id="resumen" class="tarjeta p-4 mb-5">
+      <p>
+        Ingeniera de Sistemas con <strong>6 años de experiencia</strong> en desarrollo de aplicaciones web.
+        Me especializo en construir interfaces accesibles con HTML, CSS y JavaScript, y APIs con Node.js.
+      </p>
+      <p class="texto-extra" id="textoExtra">
+        He liderado equipos pequeños con metodologías ágiles (Scrum y Kanban), participé en la migración de sistemas
+        heredados a arquitecturas modernas y disfruto enseñar: imparto talleres de programación para estudiantes
+        de secundaria. Mi objetivo es crear software útil, mantenible y centrado en las personas.
+      </p>
+      <button id="btnLeerMas" class="btn btn-link px-0">Leer más</button>
+    </article>
+
+    <div class="row g-4">
+      <!-- ===== HABILIDADES TÉCNICAS (barras de progreso) ===== -->
+      <section class="col-md-6">
+        <h2 class="h4 mb-3"><i class="bi bi-code-slash"></i> Habilidades técnicas</h2>
+        <div id="habilidades">
+          <label>HTML5 y CSS3</label>
+          <div class="progress mb-3" role="progressbar"><div class="progress-bar barra-habilidad bg-primary" data-nivel="95"></div></div>
+          <label>JavaScript</label>
+          <div class="progress mb-3" role="progressbar"><div class="progress-bar barra-habilidad bg-success" data-nivel="90"></div></div>
+          <label>Bootstrap</label>
+          <div class="progress mb-3" role="progressbar"><div class="progress-bar barra-habilidad bg-info" data-nivel="85"></div></div>
+          <label>Node.js / Express</label>
+          <div class="progress mb-3" role="progressbar"><div class="progress-bar barra-habilidad bg-warning" data-nivel="75"></div></div>
+          <label>SQL (MySQL / PostgreSQL)</label>
+          <div class="progress mb-3" role="progressbar"><div class="progress-bar barra-habilidad bg-danger" data-nivel="70"></div></div>
+        </div>
+      </section>
+
+      <!-- ===== COMPETENCIAS (acordeón de Bootstrap) ===== -->
+      <section class="col-md-6">
+        <h2 class="h4 mb-3"><i class="bi bi-people"></i> Competencias blandas</h2>
+        <div class="accordion" id="acordeonCompetencias">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#c1">Trabajo en equipo</button>
+            </h3>
+            <div id="c1" class="accordion-collapse collapse show" data-bs-parent="#acordeonCompetencias">
+              <div class="accordion-body">Coordinación con diseñadores, testers y clientes en equipos de 4 a 10 personas.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2">Comunicación</button>
+            </h3>
+            <div id="c2" class="accordion-collapse collapse" data-bs-parent="#acordeonCompetencias">
+              <div class="accordion-body">Presentación de avances a clientes no técnicos y redacción de documentación clara.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c3">Resolución de problemas</button>
+            </h3>
+            <div id="c3" class="accordion-collapse collapse" data-bs-parent="#acordeonCompetencias">
+              <div class="accordion-body">Análisis de errores en producción y propuestas de mejora basadas en métricas.</div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="h5 mt-4">Herramientas</h2>
+        <div id="etiquetas">
+          <span class="badge rounded-pill text-bg-secondary">Git</span>
+          <span class="badge rounded-pill text-bg-secondary">VS Code</span>
+          <span class="badge rounded-pill text-bg-secondary">Figma</span>
+          <span class="badge rounded-pill text-bg-secondary">Docker</span>
+          <span class="badge rounded-pill text-bg-secondary">Jira</span>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <button id="btnArriba" class="btn btn-warning rounded-circle" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+  <footer class="text-center py-3">© <span id="anio"></span> Ana Lucía Mendoza Vargas · Proyecto académico: Manipulación del DOM</footer>
+
+  <script src="../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/perfil.js"></script>
+</body>
+</html>

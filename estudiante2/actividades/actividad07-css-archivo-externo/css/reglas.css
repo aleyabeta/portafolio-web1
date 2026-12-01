@@ -1,0 +1,54 @@
+#titulo {
+    color: blue;
+}
+
+.p1 {
+    background-color: aqua;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Primer aporte */
+.aporte1 {
+    color: red;
+    background-color: yellow;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+/* Segundo aporte */
+.aporte2 {
+    color: blue;
+    background-color: pink;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-style: italic;
+}
+
+/* Tercer aporte */
+.aporte3 {
+    color: green;
+    background-color: lightblue;
+    font-family: 'Courier New', monospace;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Cuarto aporte */
+.aporte4 {
+    color: purple;
+    background-color: orange;
+    font-family: Verdana, sans-serif;
+    font-size: 19px;
+    font-style: italic;
+}
+
+/* Quinto aporte */
+.aporte5 {
+    color: white;
+    background-color: darkgreen;
+    font-family: Impact, sans-serif;
+    font-size: 21px;
+}

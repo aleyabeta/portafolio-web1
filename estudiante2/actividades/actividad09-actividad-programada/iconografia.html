@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejemplo de Iconografía en HTML y CSS</title>
+
+    <link rel="stylesheet"
+          href="css/all.min.css">
+
+    <style>
+
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #222;
+        }
+
+        .contenedor {
+            max-width: 850px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .iconos {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .item {
+            width: 130px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            background-color: #ffffff;
+        }
+
+        .item i {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .item p {
+            margin: 0;
+            font-weight: bold;
+        }
+
+
+        .inicio {
+            color: #2563eb;
+        }
+
+        .usuario {
+            color: #16a34a;
+        }
+
+        .buscar {
+            color: #f59e0b;
+        }
+
+        .configuracion {
+            color: #7c3aed;
+        }
+
+        .carrito {
+            color: #dc2626;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Iconografía en HTML y CSS</h1>
+
+        <p>
+            Los iconos pueden comunicar acciones o funciones de una interfaz
+            de forma rápida y visual.
+        </p>
+
+        <div class="iconos">
+
+            <div class="item">
+                <i class="fa-solid fa-house inicio"></i>
+                <p>Inicio</p>
+            </div>
+
+            <div class="item">
+                <i class="fa-solid fa-user usuario"></i>
+                <p>Usuario</p>
+            </div>
+
+            <div class="item">
+                <i class="fa-solid fa-magnifying-glass buscar"></i>
+                <p>Buscar</p>
+            </div>
+
+            <div class="item">
+                <i class="fa-solid fa-gear configuracion"></i>
+                <p>Configuración</p>
+            </div>
+
+            <div class="item">
+                <i class="fa-solid fa-cart-shopping carrito"></i>
+                <p>Carrito</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

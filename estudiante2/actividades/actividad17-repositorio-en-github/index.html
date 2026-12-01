@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guía interactiva de Git y GitHub en español: comandos, ejemplos, flujos de trabajo y práctica para principiantes.">
+  <meta name="theme-color" content="#0d1021">
+  <title>Git & GitHub — Guía interactiva</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio de la guía">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 2.5 29.5 16 16 29.5 2.5 16 16 2.5Z" fill="#FF765C"/><path d="M11 11.2V18a3.7 3.7 0 0 0 3.7 3.7h2.8" stroke="#0F1426" stroke-width="2.3" stroke-linecap="round"/><path d="M11 10.7a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM20.4 18.2a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8Z" fill="#0F1426"/><path d="M16.7 10.9v7.5" stroke="#0F1426" stroke-width="2.3" stroke-linecap="round"/><circle cx="16.7" cy="10.9" r="1.8" fill="#0F1426"/></svg></span>
+        <span class="brand-wordmark">git<span>&</span>github<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#aprender">Aprender</a>
+        <a href="#comandos">Comandos</a>
+        <a href="#flujo">Flujo de trabajo</a>
+        <a href="#practica">Practicar</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-button theme-toggle" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20.3 15.7A8.5 8.5 0 0 1 8.3 3.7 8.5 8.5 0 1 0 20.3 15.7Z"/></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M2 12h2m16 0h2M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"/></svg>
+        </button>
+        <a class="header-cta" href="#comandos">Explorar guía <span aria-hidden="true">↗</span></a>
+        <button type="button" class="icon-button menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Navegación móvil" hidden>
+      <a href="#aprender">Aprender</a><a href="#comandos">Comandos</a><a href="#flujo">Flujo de trabajo</a><a href="#practica">Practicar</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> TU KIT DE DESARROLLADOR</div>
+        <h1>Domina Git.<br><span>Controla tu código.</span></h1>
+        <p>De tu primer <code>commit</code> a tu primer <code>pull request</code>. Aprende Git y GitHub con una guía clara, comandos reales y ejemplos que sí puedes usar.</p>
+        <div class="hero-buttons">
+          <a href="#aprender" class="button button-primary">Empezar a aprender <span aria-hidden="true">→</span></a>
+          <a href="#comandos" class="button button-outline">Ver todos los comandos <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-points"><span><span class="check" aria-hidden="true">✓</span> Desde cero</span><span><span class="check" aria-hidden="true">✓</span> Ejemplos prácticos</span><span><span class="check" aria-hidden="true">✓</span> Sin instalaciones extra</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="terminal" aria-label="Ejemplo de comandos de Git">
+          <div class="terminal-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>~/mi-primer-proyecto</span><span class="terminal-symbol">⌘</span></div>
+          <div class="terminal-body" id="heroTerminal">
+            <div><span class="term-prompt">➜</span> <span class="term-dir">~</span> git init</div>
+            <div class="term-muted">Repositorio Git vacío inicializado.</div>
+            <div><span class="term-prompt">➜</span> <span class="term-dir">~</span> git add .</div>
+            <div><span class="term-prompt">➜</span> <span class="term-dir">~</span> git commit -m <span class="term-string">"Mi primer commit"</span></div>
+            <div class="term-muted">[main (root-commit) a1b2c3d] Mi primer commit</div>
+            <div><span class="term-prompt">➜</span> <span class="term-dir">~</span> git status</div>
+            <div class="term-success">✓ Árbol de trabajo limpio</div>
+            <div><span class="term-prompt">➜</span> <span class="term-dir">~</span> <span class="cursor-block"></span></div>
+          </div>
+          <div class="terminal-footer"><span><span class="online-dot"></span> LOCAL / GIT</span><span>100% listo para comenzar</span></div>
+        </div>
+        <div class="floating-badge"><span class="floating-icon">⌁</span><span><strong>Commit creado</strong><small>Tu progreso, guardado.</small></span><span class="floating-ok">✓</span></div>
+      </div>
+    </section>
+
+    <section class="stat-section container" aria-label="Características de la guía">
+      <div class="stat"><strong id="totalCommands">40+</strong><span>Comandos explicados</span></div>
+      <div class="stat"><strong>7</strong><span>Categorías esenciales</span></div>
+      <div class="stat"><strong>4</strong><span>Pasos para empezar</span></div>
+      <div class="stat"><strong>100%</strong><span>Gratis y sin conexión</span></div>
+    </section>
+
+    <section id="aprender" class="learn-section section-space container">
+      <div class="section-heading"><div><div class="section-kicker">01 / FUNDAMENTOS</div><h2>Primero lo esencial<span class="period">.</span></h2><p>Entiende para qué sirve cada herramienta antes de memorizar comandos.</p></div></div>
+      <div class="concept-grid">
+        <article class="concept-card"><div class="concept-icon git-concept"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 4 44 24 24 44 4 24 24 4Z" fill="#FC6D53"/><path d="M17 17v12c0 2.2 1.8 4 4 4h8M17 16a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm15 15a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z" stroke="#241D25" stroke-width="3" stroke-linecap="round"/><path d="M25 15v13" stroke="#241D25" stroke-width="3" stroke-linecap="round"/></svg></div><div class="concept-label">CONTROL DE VERSIONES</div><h3>¿Qué es Git?</h3><p>Git guarda el historial de cambios de tus archivos. Puedes experimentar con ramas, comparar versiones y recuperar trabajo anterior.</p><div class="concept-foot"><span>Funciona en tu computadora</span><span class="pill pill-orange">LOCAL</span></div></article>
+        <article class="concept-card"><div class="concept-icon github-concept"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.75-1.32-3.75-1.32-.5-1.3-1.23-1.64-1.23-1.64-1-.68.08-.67.08-.67 1.1.08 1.67 1.13 1.67 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.39-1.2.71-1.48-2.47-.28-5.06-1.23-5.06-5.48 0-1.22.43-2.2 1.14-2.98-.11-.28-.5-1.41.11-2.94 0 0 .93-.3 3.05 1.14A10.55 10.55 0 0 1 12 6.24c.94 0 1.88.13 2.76.37 2.12-1.44 3.04-1.14 3.04-1.14.61 1.53.23 2.66.12 2.94.71.78 1.14 1.76 1.14 2.98 0 4.26-2.6 5.2-5.08 5.48.4.35.76 1.03.76 2.08v3.04c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg></div><div class="concept-label">COLABORACIÓN EN LA NUBE</div><h3>¿Qué es GitHub?</h3><p>GitHub aloja repositorios Git en internet para compartir proyectos, revisar cambios con pull requests y trabajar en equipo.</p><div class="concept-foot"><span>Colabora y publica en línea</span><span class="pill pill-purple">REMOTO</span></div></article>
+        <article class="concept-card"><div class="concept-icon workflow-concept"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="10" r="4"/><circle cx="35" cy="23" r="4"/><circle cx="13" cy="38" r="4"/><path d="M13 14v20M17 10h6a12 12 0 0 1 12 9M17 38h6a12 12 0 0 0 12-11"/></svg></div><div class="concept-label">LA IDEA CLAVE</div><h3>¿Cómo trabajan juntos?</h3><p>Modificas archivos en tu PC, guardas versiones con Git y las envías a GitHub para sincronizarlas y colaborar.</p><div class="concept-foot"><span>Git + GitHub = mejor flujo</span><span class="pill pill-green">EN EQUIPO</span></div></article>
+      </div>
+      <div class="install-callout"><span class="callout-icon" aria-hidden="true">⌘</span><div><strong>¿Aún no tienes Git?</strong><p>Instálalo desde <a href="https://git-scm.com/downloads" target="_blank" rel="noopener noreferrer">git-scm.com</a> y comprueba la instalación con <code>git --version</code>. GitHub CLI (<code>gh</code>) es opcional.</p></div><a class="callout-link" href="https://git-scm.com/downloads" target="_blank" rel="noopener noreferrer">Descargar Git ↗</a></div>
+    </section>
+
+    <section id="comandos" class="commands-section section-space">
+      <div class="container">
+        <div class="section-heading commands-title"><div><div class="section-kicker">02 / REFERENCIA RÁPIDA</div><h2>El arsenal de comandos<span class="period">.</span></h2><p>Encuentra el comando correcto, entiende qué hace y cópialo con un clic.</p></div><div class="keyboard-tip"><kbd>Ctrl</kbd> + <kbd>K</kbd><span>Buscar rápido</span></div></div>
+        <div class="command-workspace">
+          <aside class="filters-panel" aria-label="Filtros de comandos">
+            <div class="filters-heading">EXPLORAR POR TEMA</div>
+            <div class="category-list" id="categoryList"></div>
+            <div class="sidebar-note"><span aria-hidden="true">✦</span><strong>Consejo rápido</strong><p>Usa <code>git status</code> antes y después de cambios importantes. Es tu mejor aliado.</p></div>
+          </aside>
+          <div class="command-content">
+            <div class="search-toolbar">
+              <label class="search-box" for="commandSearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="commandSearch" type="search" autocomplete="off" spellcheck="false" placeholder="Buscar un comando o palabra clave..."><kbd>/</kbd></label>
+              <button type="button" class="favorites-button" id="favoritesToggle" aria-pressed="false" title="Mostrar solo favoritos"><span aria-hidden="true">☆</span><span>Guardados</span></button>
+            </div>
+            <div class="command-subtoolbar"><div class="scope-tabs" role="group" aria-label="Tipo de comando"><button type="button" class="scope-tab active" data-scope="all" aria-pressed="true">Todos</button><button type="button" class="scope-tab" data-scope="git" aria-pressed="false">Git</button><button type="button" class="scope-tab" data-scope="github" aria-pressed="false">GitHub CLI</button></div><span class="results-count" id="resultsCount" aria-live="polite">Cargando comandos...</span></div>
+            <div class="command-list" id="commandList"></div>
+            <div class="empty-state" id="emptyState" hidden><span class="empty-icon" aria-hidden="true">⌕</span><h3>No encontramos ese comando</h3><p>Prueba otro término o borra los filtros para ver todos los comandos.</p><button type="button" class="button button-outline" id="clearFilters">Limpiar filtros</button></div>
+            <div class="command-tip"><span aria-hidden="true">💡</span> <strong>Importante:</strong> reemplaza los nombres de ejemplo (<code>mi-proyecto</code>, <code>usuario</code>, <code>archivo.txt</code>) por los de tu proyecto.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="flujo" class="workflow-section section-space container">
+      <div class="section-heading"><div><div class="section-kicker">03 / DE LA TEORÍA A LA ACCIÓN</div><h2>Tu primer proyecto, paso a paso<span class="period">.</span></h2><p>Un recorrido completo para crear tu repositorio y subirlo a GitHub.</p></div></div>
+      <div class="steps-grid">
+        <article class="step-card"><div class="step-top"><span class="step-number">01</span><span class="step-line"></span><span class="step-emoji" aria-hidden="true">📁</span></div><h3>Inicia Git</h3><p>Abre la terminal dentro de tu carpeta y crea un repositorio.</p><div class="step-code"><code>git init</code><button type="button" class="copy-button compact-copy" data-copy="git init" aria-label="Copiar git init" title="Copiar comando">⧉</button></div></article>
+        <article class="step-card"><div class="step-top"><span class="step-number">02</span><span class="step-line"></span><span class="step-emoji" aria-hidden="true">✍️</span></div><h3>Guarda cambios</h3><p>Selecciona los archivos y registra una versión del proyecto.</p><div class="step-code"><code>git add .<br>git commit -m "Inicio"</code><button type="button" class="copy-button compact-copy" data-copy="git add .&#10;git commit -m &quot;Inicio&quot;" aria-label="Copiar comandos para hacer commit" title="Copiar comandos">⧉</button></div></article>
+        <article class="step-card"><div class="step-top"><span class="step-number">03</span><span class="step-line"></span><span class="step-emoji" aria-hidden="true">🔗</span></div><h3>Conecta GitHub</h3><p>Crea antes un repositorio vacío en GitHub y enlázalo.</p><div class="step-code"><code>git branch -M main<br>git remote add origin URL</code><button type="button" class="copy-button compact-copy" data-copy="git branch -M main&#10;git remote add origin URL" aria-label="Copiar comandos para conectar remoto" title="Copiar comandos">⧉</button></div></article>
+        <article class="step-card"><div class="step-top"><span class="step-number">04</span><span class="step-emoji" aria-hidden="true">🚀</span></div><h3>Sube tu proyecto</h3><p>Envía tu rama principal a GitHub y establece el seguimiento.</p><div class="step-code"><code>git push -u origin main</code><button type="button" class="copy-button compact-copy" data-copy="git push -u origin main" aria-label="Copiar comando para subir proyecto" title="Copiar comando">⧉</button></div></article>
+      </div>
+      <div class="workflow-bottom"><div class="flow-illustration" aria-label="Flujo de trabajo: archivos, staging, repositorio local y GitHub"><div class="flow-node"><span>📄</span><strong>Archivos</strong><small>Modificas</small></div><span class="flow-arrow">→<small>git add</small></span><div class="flow-node"><span>📦</span><strong>Staging</strong><small>Preparas</small></div><span class="flow-arrow">→<small>git commit</small></span><div class="flow-node"><span>💾</span><strong>Git local</strong><small>Guardas</small></div><span class="flow-arrow">→<small>git push</small></span><div class="flow-node last"><span>☁️</span><strong>GitHub</strong><small>Compartes</small></div></div><p>Este es el flujo que repetirás en la mayoría de tus proyectos. Para descargar cambios del remoto, normalmente usarás <code>git pull</code>.</p></div>
+    </section>
+
+    <section class="collab-section section-space container" id="colaboracion"><div class="collab-panel"><div class="collab-copy"><div class="section-kicker">04 / TRABAJO EN EQUIPO</div><h2>Trabaja en ramas.<br><span>Sin romper nada.</span></h2><p>Una rama te deja desarrollar funcionalidades sin modificar directamente la rama principal. Luego puedes proponer integrar tus cambios mediante un pull request.</p><ol class="collab-steps"><li><span>1</span><div><strong>Actualiza tu proyecto</strong><code>git pull origin main</code></div></li><li><span>2</span><div><strong>Crea tu rama</strong><code>git switch -c nueva-funcion</code></div></li><li><span>3</span><div><strong>Guarda y sube tus cambios</strong><code>git add . && git commit -m "Nueva función"</code><code>git push -u origin nueva-funcion</code></div></li><li><span>4</span><div><strong>Abre un Pull Request en GitHub</strong><small>Revisa, conversa y fusiona el trabajo.</small></div></li></ol></div><div class="collab-art" aria-hidden="true"><div class="branch-title"><span class="branch-pulse"></span> VISUALIZACIÓN DE RAMAS</div><svg class="branch-svg" viewBox="0 0 390 380" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M107 33V348" stroke="#747DF7" stroke-width="5" stroke-linecap="round"/><path d="M107 102C107 126 160 129 195 160S234 204 234 222V267C234 301 177 309 107 316" stroke="#FF896B" stroke-width="5" stroke-linecap="round"/><circle cx="107" cy="59" r="11" fill="#747DF7" stroke="#1A1E37" stroke-width="5"/><circle cx="107" cy="104" r="11" fill="#747DF7" stroke="#1A1E37" stroke-width="5"/><circle cx="107" cy="220" r="11" fill="#747DF7" stroke="#1A1E37" stroke-width="5"/><circle cx="107" cy="316" r="12" fill="#747DF7" stroke="#1A1E37" stroke-width="5"/><circle cx="107" cy="348" r="11" fill="#747DF7" stroke="#1A1E37" stroke-width="5"/><circle cx="234" cy="221" r="11" fill="#FF896B" stroke="#1A1E37" stroke-width="5"/><circle cx="234" cy="269" r="11" fill="#FF896B" stroke="#1A1E37" stroke-width="5"/><rect x="142" y="47" width="104" height="30" rx="15" fill="#303659"/><text x="194" y="67" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="700" fill="#C5CCFF">main</text><rect x="259" y="207" width="115" height="30" rx="15" fill="#45313B"/><text x="316.5" y="227" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="700" fill="#FFB3A0">nueva-función</text><rect x="146" y="313" width="118" height="30" rx="15" fill="#263D3A"/><text x="205" y="333" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="700" fill="#91D7BB">merge ✓</text></svg><div class="branch-bottom"><span><i class="legend-main"></i> main</span><span><i class="legend-feature"></i> feature</span></div></div></div></section>
+
+    <section id="practica" class="practice-section section-space container"><div class="section-heading"><div><div class="section-kicker">05 / PONTE A PRUEBA</div><h2>¿Cuánto aprendiste<span class="period">?</span></h2><p>Tres preguntas rápidas para comprobar lo esencial.</p></div></div><div class="quiz-card"><div class="quiz-heading"><span class="quiz-label">MINI QUIZ · GIT Y GITHUB</span><span id="quizProgress">Pregunta 1 de 3</span></div><div class="quiz-progress-track"><div id="quizProgressBar" class="quiz-progress-fill"></div></div><div id="quizContent"></div><div id="quizResult" class="quiz-result" hidden></div></div></section>
+
+    <section class="faq-section container section-space"><div class="section-heading"><div><div class="section-kicker">06 / DUDAS FRECUENTES</div><h2>Lo que suele confundir<span class="period">.</span></h2></div></div><div class="faq-list"><details><summary>¿Git y GitHub son lo mismo?<span aria-hidden="true">+</span></summary><p>No. Git es una herramienta de control de versiones que funciona localmente. GitHub es una plataforma para alojar repositorios Git y colaborar mediante funciones como los pull requests.</p></details><details><summary>¿Qué diferencia hay entre git add y git commit?<span aria-hidden="true">+</span></summary><p><code>git add</code> prepara cambios en el área de staging. <code>git commit</code> registra una versión de esos cambios preparados en el historial local.</p></details><details><summary>¿Qué diferencia hay entre git fetch y git pull?<span aria-hidden="true">+</span></summary><p><code>git fetch</code> descarga referencias y cambios remotos sin integrarlos automáticamente a tu rama actual. <code>git pull</code> descarga e integra esos cambios (por combinación o rebase, según la configuración).</p></details><details><summary>¿Necesito internet para usar Git?<span aria-hidden="true">+</span></summary><p>No, los comandos locales como <code>git init</code>, <code>git add</code> y <code>git commit</code> funcionan sin conexión. Necesitas internet al comunicarte con GitHub, por ejemplo con <code>git push</code> o <code>git pull</code>.</p></details><details><summary>¿Cómo evito subir contraseñas o carpetas innecesarias?<span aria-hidden="true">+</span></summary><p>Crea un archivo <code>.gitignore</code> y añade rutas como <code>.env</code>, <code>node_modules/</code> o archivos generados. No subas claves ni tokens. Si un secreto ya llegó al historial, borrarlo del archivo no basta: debes revocarlo o reemplazarlo.</p></details></div></section>
+
+    <section class="closing-section container"><div class="closing-content"><div class="section-kicker">SIGUIENTE NIVEL</div><h2>El mejor momento para<br>hacer tu primer commit es hoy.</h2><p>Abre una terminal, crea un proyecto pequeño y practica. La soltura se gana usando los comandos, no memorizándolos.</p><a href="#comandos" class="button button-primary">Volver a los comandos <span aria-hidden="true">↑</span></a></div><div class="closing-decoration" aria-hidden="true">git commit<br><span>-m "¡Lo logré!"</span></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><span class="brand-wordmark">git<span>&</span>github<span class="brand-dot">.</span></span><p>Guía interactiva en español · Aprende a tu ritmo.</p></div><div class="footer-links"><a href="https://git-scm.com/docs" target="_blank" rel="noopener noreferrer">Documentación Git ↗</a><a href="https://docs.github.com/es" target="_blank" rel="noopener noreferrer">Documentación GitHub ↗</a><a href="https://cli.github.com/manual/" target="_blank" rel="noopener noreferrer">Manual GitHub CLI ↗</a></div></div><div class="container footer-bottom"><span>Creado para aprender, practicar y construir.</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Mendoza | Datos personales</title>
+  <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- ===== MENÚ DE NAVEGACIÓN (común a todas las páginas) ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-person-badge"></i> Ana Mendoza</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Datos personales</a></li>
+          <li class="nav-item"><a class="nav-link" href="perfil.html">Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="experiencia.html">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="formacion.html">Formación</a></li>
+          <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="referencias.html">Referencias</a></li>
+        </ul>
+        <button id="btnTema" class="btn btn-sm btn-outline-light ms-lg-3"><i class="bi bi-moon"></i> Oscuro</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== ENCABEZADO CON FOTOGRAFÍA ===== -->
+  <header class="hero py-5 mb-5">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-md-4 text-center">
+          <img
+            id="fotoPerfil"
+            class="foto-perfil shadow"
+            src="img/perfil.jpg"
+            alt="Fotografía de Ana Mendoza"
+            title="Pasa el mouse para ampliar">
+        </div>
+        <div class="col-md-8">
+          <p id="saludo" class="mb-1 text-warning fw-semibold">Hola</p>
+          <h1 class="display-5 fw-bold">Ana Lucía Mendoza Vargas</h1>
+          <p class="lead">Ingeniera de Sistemas · Desarrolladora Web Full Stack</p>
+          <span class="badge bg-warning text-dark me-1">Disponible para proyectos</span>
+          <span class="badge bg-light text-dark">Trabajo remoto</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mb-5">
+    <div class="row g-4">
+      <!-- ===== DATOS PERSONALES (lista de descripción) ===== -->
+      <section class="col-lg-5">
+        <div class="tarjeta p-4 h-100">
+          <h2 class="titulo-seccion h4 mb-4">Datos personales</h2>
+          <dl class="row mb-0">
+            <dt class="col-5">Nacionalidad</dt><dd class="col-7">Latinoamericana</dd>
+            <dt class="col-5">Edad</dt><dd class="col-7" id="edad" data-nacimiento="1996-05-14">—</dd>
+            <dt class="col-5">Idiomas</dt><dd class="col-7">Español (nativo), Inglés (B2)</dd>
+            <dt class="col-5">Ciudad</dt><dd class="col-7">Ciudad Capital</dd>
+            <dt class="col-5">Licencia</dt><dd class="col-7">Categoría B</dd>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ===== CONTACTO (list-group de Bootstrap) ===== -->
+      <section class="col-lg-7">
+        <div class="tarjeta p-4 h-100">
+          <h2 class="titulo-seccion h4 mb-4">Contacto</h2>
+          <ul class="list-group list-group-flush mb-3">
+            <li class="list-group-item bg-transparent">
+              <i class="bi bi-envelope-fill text-primary"></i>
+              <a id="enlaceCorreo" href="#">ana.mendoza@ejemplo.com</a>
+              <!-- Evento forma 1: atributo HTML onclick -->
+              <button class="btn btn-sm btn-outline-secondary ms-2" onclick="copiarCorreo()"><i class="bi bi-clipboard"></i> Copiar</button>
+            </li>
+            <li class="list-group-item bg-transparent"><i class="bi bi-telephone-fill text-success"></i> +00 700 123 456</li>
+            <li class="list-group-item bg-transparent"><i class="bi bi-linkedin text-info"></i> linkedin.com/in/ana-mendoza-dev</li>
+            <li class="list-group-item bg-transparent"><i class="bi bi-github"></i> github.com/anamendoza-dev</li>
+          </ul>
+          <div id="avisoCopiado" class="alert alert-success py-2 d-none" role="alert">¡Correo copiado al portapapeles!</div>
+
+          <!-- Formulario de contacto -->
+          <form id="formContacto" novalidate>
+            <div class="row g-2">
+              <div class="col-sm-6"><input id="nombre" class="form-control" placeholder="Tu nombre" required></div>
+              <div class="col-sm-6"><input id="correo" type="email" class="form-control" placeholder="Tu correo" required></div>
+              <div class="col-12">
+                <textarea id="mensaje" class="form-control" rows="3" maxlength="200" placeholder="Escribe tu mensaje" required></textarea>
+                <small class="text-muted"><span id="contador">0</span>/200 caracteres</small>
+              </div>
+              <div class="col-12"><button class="btn btn-primary" type="submit"><i class="bi bi-send"></i> Enviar</button></div>
+            </div>
+          </form>
+          <p id="respuesta" class="mt-3 fw-semibold"></p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <button id="btnArriba" class="btn btn-warning rounded-circle" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+  <footer class="text-center py-3">© <span id="anio"></span> Ana Lucía Mendoza Vargas · Proyecto académico: Manipulación del DOM</footer>
+
+  <script src="../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

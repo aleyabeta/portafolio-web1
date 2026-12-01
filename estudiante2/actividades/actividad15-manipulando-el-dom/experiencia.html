@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Mendoza | Experiencia laboral</title>
+  <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-person-badge"></i> Ana Mendoza</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Datos personales</a></li>
+          <li class="nav-item"><a class="nav-link" href="perfil.html">Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="experiencia.html">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="formacion.html">Formación</a></li>
+          <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="referencias.html">Referencias</a></li>
+        </ul>
+        <button id="btnTema" class="btn btn-sm btn-outline-light ms-lg-3"><i class="bi bi-moon"></i> Oscuro</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h1 class="titulo-seccion mb-4">Experiencia laboral</h1>
+
+    <div class="row g-5">
+      <!-- ===== LÍNEA DE TIEMPO (lista) ===== -->
+      <section class="col-lg-5">
+        <h2 class="h4 mb-4"><i class="bi bi-clock-history"></i> Trayectoria</h2>
+        <ul class="linea-tiempo">
+          <li>
+            <h3 class="h6 mb-0">Desarrolladora Full Stack Senior</h3>
+            <small class="text-muted">TecnoSoluciones S.A. · 2023 – actualidad</small>
+            <p class="mb-0 mt-1">Lidera el desarrollo del portal de clientes usado por 20 000 usuarios.</p>
+          </li>
+          <li>
+            <h3 class="h6 mb-0">Desarrolladora Front-end</h3>
+            <small class="text-muted">Agencia Creativa Pixel · 2021 – 2023</small>
+            <p class="mb-0 mt-1">Construyó más de 15 sitios responsivos con Bootstrap y JavaScript.</p>
+          </li>
+          <li>
+            <h3 class="h6 mb-0">Analista Programadora Junior</h3>
+            <small class="text-muted">Banco Regional · 2019 – 2021</small>
+            <p class="mb-0 mt-1">Mantenimiento de sistemas internos y reportes en SQL.</p>
+          </li>
+          <li>
+            <h3 class="h6 mb-0">Pasante de Soporte TI</h3>
+            <small class="text-muted">Municipalidad Central · 2018</small>
+            <p class="mb-0 mt-1">Soporte técnico a 120 usuarios y gestión de inventario de equipos.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ===== TABLA GENERADA DESDE JAVASCRIPT ===== -->
+      <section class="col-lg-7">
+        <h2 class="h4 mb-3"><i class="bi bi-table"></i> Detalle de cargos</h2>
+        <div class="input-group mb-3">
+          <span class="input-group-text"><i class="bi bi-search"></i></span>
+          <input id="buscador" type="search" class="form-control" placeholder="Filtrar por empresa, cargo o tecnología...">
+        </div>
+        <div class="table-responsive">
+          <table class="table table-striped table-hover align-middle tarjeta overflow-hidden">
+            <thead class="table-dark">
+              <tr><th>Periodo</th><th>Empresa</th><th>Cargo</th><th>Tecnologías</th></tr>
+            </thead>
+            <!-- Las filas se crean con createElement en experiencia.js -->
+            <tbody id="cuerpoTabla"></tbody>
+          </table>
+        </div>
+        <p class="text-muted small">Haz clic en una fila para resaltarla. Total de cargos: <strong id="totalCargos">0</strong></p>
+      </section>
+    </div>
+  </main>
+
+  <button id="btnArriba" class="btn btn-warning rounded-circle" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+  <footer class="text-center py-3">© <span id="anio"></span> Ana Lucía Mendoza Vargas · Proyecto académico: Manipulación del DOM</footer>
+
+  <script src="../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/experiencia.js"></script>
+</body>
+</html>

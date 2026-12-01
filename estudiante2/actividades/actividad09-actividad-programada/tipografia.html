@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo de Tipografía en HTML y CSS</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px;
+      background: #f5f5f5;
+      color: #222;
+      font-family: Arial, sans-serif;
+    }
+
+    .contenedor {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: 42px;
+      font-weight: bold;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+
+    .sans {
+      font-family: Arial, sans-serif;
+      font-size: 20px;
+      line-height: 1.6;
+    }
+
+    .serif {
+      font-family: Georgia, serif;
+      font-size: 20px;
+      line-height: 1.7;
+    }
+
+    .monospace {
+      font-family: "Courier New", monospace;
+      font-size: 18px;
+      background: #eeeeee;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .destacado {
+      font-weight: 700;
+      font-style: italic;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Tipografía en HTML y CSS</h1>
+
+    <p class="sans">
+      Este párrafo utiliza una familia sans-serif, un tamaño de 20 píxeles
+      y un interlineado de 1.6.
+    </p>
+
+    <p class="serif">
+      Este párrafo utiliza una familia serif, útil para comparar la apariencia
+      de las letras con la familia anterior.
+    </p>
+
+    <p class="monospace">
+      Este texto utiliza Courier New, una fuente monoespaciada.
+    </p>
+
+    <p class="destacado">
+      Este texto demuestra peso, cursiva y subrayado.
+    </p>
+  </div>
+</body>
+</html>

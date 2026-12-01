@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Mendoza | Proyectos</title>
+  <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-person-badge"></i> Ana Mendoza</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" 
+      aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Datos personales</a></li>
+          <li class="nav-item"><a class="nav-link" href="perfil.html">Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="experiencia.html">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="formacion.html">Formación</a></li>
+          <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="referencias.html">Referencias</a></li>
+        </ul>
+        <button id="btnTema" class="btn btn-sm btn-outline-light ms-lg-3"><i class="bi bi-moon"></i> Oscuro</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <div class="text-center mb-4">
+      <h1 class="fw-bold">Proyectos</h1>
+      <p class="text-muted">Trabajos personales y profesionales. Usa los filtros para clasificarlos.</p>
+      <!-- ===== FILTROS (button group) ===== -->
+      <div class="btn-group flex-wrap" id="filtros" role="group" aria-label="Filtrar proyectos">
+        <button class="btn btn-outline-primary active" data-filtro="todos">Todos</button>
+        <button class="btn btn-outline-primary" data-filtro="web">Web</button>
+        <button class="btn btn-outline-primary" data-filtro="movil">Móvil</button>
+        <button class="btn btn-outline-primary" data-filtro="datos">Datos</button>
+      </div>
+    </div>
+
+    <!-- ===== GRILLA DE TARJETAS ===== -->
+    <div class="row g-4" id="grillaProyectos">
+      <div class="col-sm-6 col-lg-4 proyecto" data-categoria="web">
+        <div class="card tarjeta tarjeta-proyecto h-100">
+          <img src="img/proyecto1.svg" class="card-img-top" alt="Captura del portal de clientes">
+          <div class="card-body">
+            <span class="badge text-bg-primary mb-2">Web</span>
+            <h2 class="card-title h5">Portal de Clientes</h2>
+            <p class="card-text">Sistema de autogestión para 20 000 usuarios con pagos en línea.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <button class="btn btn-sm btn-primary ver-detalle" data-bs-toggle="modal" data-bs-target="#modalProyecto"
+              data-titulo="Portal de Clientes" data-detalle="Desarrollado con Node.js, React y PostgreSQL. Redujo en 40% las llamadas al call center.">Ver detalle</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 proyecto" data-categoria="movil">
+        <div class="card tarjeta tarjeta-proyecto h-100">
+          <img src="img/proyecto2.svg" class="card-img-top" alt="Aplicación móvil de turnos">
+          <div class="card-body">
+            <span class="badge text-bg-success mb-2">Móvil</span>
+            <h2 class="card-title h5">App Turnos Salud</h2>
+            <p class="card-text">Aplicación para reservar turnos médicos con notificaciones.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <button class="btn btn-sm btn-primary ver-detalle" data-bs-toggle="modal" data-bs-target="#modalProyecto"
+              data-titulo="App Turnos Salud" data-detalle="Proyecto personal con Ionic y Firebase. Más de 1 500 descargas.">Ver detalle</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 proyecto" data-categoria="datos">
+        <div class="card tarjeta tarjeta-proyecto h-100">
+          <img src="img/proyecto3.svg" class="card-img-top" alt="Tablero de indicadores">
+          <div class="card-body">
+            <span class="badge text-bg-warning mb-2">Datos</span>
+            <h2 class="card-title h5">Tablero de Ventas</h2>
+            <p class="card-text">Dashboard de indicadores comerciales en tiempo real.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <button class="btn btn-sm btn-primary ver-detalle" data-bs-toggle="modal" data-bs-target="#modalProyecto"
+              data-titulo="Tablero de Ventas" data-detalle="Python, SQL y Chart.js. Actualización automática cada 5 minutos.">Ver detalle</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-4 proyecto" data-categoria="web">
+        <div class="card tarjeta tarjeta-proyecto h-100">
+          <img src="img/proyecto4.svg" class="card-img-top" alt="Tienda en línea de artesanías">
+          <div class="card-body">
+            <span class="badge text-bg-primary mb-2">Web</span>
+            <h2 class="card-title h5">Tienda de Artesanías</h2>
+            <p class="card-text">E-commerce para una cooperativa de artesanos locales.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <button class="btn btn-sm btn-primary ver-detalle" data-bs-toggle="modal" data-bs-target="#modalProyecto"
+              data-titulo="Tienda de Artesanías" data-detalle="HTML, Bootstrap y JavaScript puro con carrito de compras en localStorage.">Ver detalle</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center mt-4 text-muted">Mostrando <strong id="contadorProyectos">4</strong> proyecto(s)</p>
+  </main>
+
+  <!-- ===== MODAL DE BOOTSTRAP (contenido cambiado con JS) ===== -->
+  <div class="modal fade" id="modalProyecto" tabindex="-1" aria-labelledby="modalTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modalTitulo">Proyecto</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body" id="modalCuerpo"></div>
+      </div>
+    </div>
+  </div>
+
+  <button id="btnArriba" class="btn btn-warning rounded-circle" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+  <footer class="text-center py-3">© <span id="anio"></span> Ana Lucía Mendoza Vargas · Proyecto académico: Manipulación del DOM</footer>
+
+  <script src="../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/proyectos.js"></script>
+</body>
+</html>

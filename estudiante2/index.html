@@ -22,6 +22,7 @@
           <li class="nav-item"><a class="nav-link" href="#unidad-2">Unidad 2</a></li>
           <li class="nav-item"><a class="nav-link" href="#unidad-3">Unidad 3</a></li>
           <li class="nav-item"><a class="nav-link" href="#unidad-4">Unidad 4</a></li>
+          <li class="nav-item"><a class="nav-link" href="#unidad-5">Unidad 5</a></li>
           <li class="nav-item"><button id="tema" class="btn btn-outline-secondary btn-sm theme-button" type="button" aria-pressed="false">Modo claro</button></li>
         </ul>
       </div>
@@ -34,7 +35,7 @@
         <div class="col-lg-8">
           <p class="eyebrow"><span class="status-dot"></span> ESTUDIANTE 02 · PORTAFOLIO INDIVIDUAL</p>
           <h1>Josue Carlos <span class="gradient-text">Soliz.</span></h1>
-          <p class="lead hero-description">Mi recorrido por Desarrollo Web I: desde los fundamentos de Internet, el hosting y los servidores, hasta páginas con HTML, CSS y Bootstrap que cobran vida con JavaScript.</p>
+          <p class="lead hero-description">Mi recorrido por Desarrollo Web I: desde los fundamentos de Internet, el hosting y los servidores, hasta páginas con HTML, CSS, Bootstrap y JavaScript, versionadas y compartidas con Git y GitHub.</p>
           <a href="#actividades" class="btn btn-accent btn-lg">Ver mis actividades ↓</a>
           <a href="#sobre-mi" class="btn btn-quiet btn-lg">Sobre mí</a>
           <p class="hero-meta mt-4 mb-0">Ingeniería de Sistemas Informáticos · Univalle Santa Cruz · 2026</p>
@@ -56,16 +57,17 @@
           <div class="col-lg-6">
             <p class="eyebrow">01 / SOBRE MÍ</p>
             <h2>Entender cómo funciona la web.</h2>
-            <p class="muted-copy mb-0">Soy estudiante de Ingeniería de Sistemas Informáticos. En este portafolio reúno, organizadas por unidad, las tareas que realicé en Desarrollo Web I: informes, presentaciones, infografías, cuestionarios y prácticas de HTML, CSS, Bootstrap y JavaScript.</p>
+            <p class="muted-copy mb-0">Soy estudiante de Ingeniería de Sistemas Informáticos. En este portafolio reúno, organizadas por unidad, las tareas que realicé en Desarrollo Web I: informes, presentaciones, infografías, cuestionarios y prácticas de HTML, CSS, Bootstrap, JavaScript y Git.</p>
           </div>
           <div class="col-lg-6">
             <div class="row row-cols-2 g-3">
               <div class="col"><div class="tech"><span class="tech-icon html-color">www</span><div><strong>Internet y web</strong><small>IP, DNS y navegadores</small></div></div></div>
               <div class="col"><div class="tech"><span class="tech-icon git-color">☁</span><div><strong>Hosting y servidores</strong><small>VPS, dedicado, correo…</small></div></div></div>
-              <div class="col"><div class="tech"><span class="tech-icon html-color">&lt;/&gt;</span><div><strong>HTML</strong><small>Tablas y formularios</small></div></div></div>
-              <div class="col"><div class="tech"><span class="tech-icon css-color">#</span><div><strong>CSS</strong><small>Reglas, cajas y color</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon html-color">&lt;/&gt;</span><div><strong>HTML y CSS</strong><small>Formularios, cajas y color</small></div></div></div>
               <div class="col"><div class="tech"><span class="tech-icon git-color">B</span><div><strong>Bootstrap</strong><small>Grillas y componentes</small></div></div></div>
-              <div class="col"><div class="tech"><span class="tech-icon js-color">JS</span><div><strong>JavaScript</strong><small>DOM y APIs</small></div></div></div>            </div>
+              <div class="col"><div class="tech"><span class="tech-icon js-color">JS</span><div><strong>JavaScript</strong><small>DOM y APIs</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon git-color">G</span><div><strong>Git / GitHub</strong><small>Ramas y pull requests</small></div></div></div>
+            </div>
           </div>
         </div>
       </div>
@@ -83,6 +85,7 @@
           <button type="button" class="filter-button" data-filter="2" aria-pressed="false">Unidad 2</button>
           <button type="button" class="filter-button" data-filter="3" aria-pressed="false">Unidad 3</button>
           <button type="button" class="filter-button" data-filter="4" aria-pressed="false">Unidad 4</button>
+          <button type="button" class="filter-button" data-filter="5" aria-pressed="false">Unidad 5</button>
         </div>
         <div class="search-wrap">
           <label class="visually-hidden" for="buscar">Buscar actividades</label>
@@ -377,6 +380,80 @@
                 <ul class="activity-topics"><li>API REST</li><li>JSON</li><li>fetch / async / await</li><li>Métodos HTTP</li><li>Códigos de estado</li></ul>
                 <div class="activity-actions">
                   <a class="btn btn-accent btn-sm" href="actividades/actividad16-mapas-mentales-consumo-de-apis/index.html">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div id="unidad-5" class="unit-block" data-unidad="5">
+        <div class="unit-header">
+          <div>
+            <span class="unit-badge">UNIDAD 5</span>
+            <h3>Git, GitHub y trabajo colaborativo</h3>
+          </div>
+          <span class="unit-count" data-total>4 actividades</span>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col activity-item" data-unidad="5">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad17-repositorio-en-github/img/captura.png" alt="Captura de la guía interactiva de Git y GitHub" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Sitio web · Repositorio GitHub</span><span class="activity-number">17</span></div>
+                <h4>Repositorio en Github</h4>
+                <p class="muted-copy">Objetivo: crear un repositorio propio en GitHub y subir un proyecto con commits. Se publicó una guía interactiva de Git y GitHub con buscador de comandos, filtros por categoría, favoritos, botón para copiar, tema claro/oscuro y un mini cuestionario.</p>
+                <ul class="activity-topics"><li>git init / add / commit</li><li>git push</li><li>Repositorio remoto</li><li>README.md</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad17-repositorio-en-github/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                  <a class="btn btn-quiet btn-sm" href="https://github.com/JOSHUAUwU92/Guia-git-githab.solizjosue" target="_blank" rel="noopener">Ver repositorio ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="5">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad18-trabajo-colaborativo/img/captura.png" alt="Captura del sitio VidaPlus" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Sitio web · Trabajo en equipo</span><span class="activity-number">18</span></div>
+                <h4>Trabajo colaborativo</h4>
+                <p class="muted-copy">Objetivo: trabajar en equipo sobre un mismo repositorio usando ramas y pull requests. En el sitio VidaPlus, cada estudiante desarrolló un servicio en su propia rama. Mi parte fue la página de asesoramiento nutricional (rama <code>feat/servicio2</code>), integrada a <code>main</code> mediante el pull request #2.</p>
+                <ul class="activity-topics"><li>Ramas</li><li>Pull request</li><li>Merge</li><li>Trabajo en equipo</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad18-trabajo-colaborativo/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                  <a class="btn btn-quiet btn-sm" href="https://github.com/aleyabeta/VidaPlus" target="_blank" rel="noopener">Ver repositorio ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="5">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad19-alternativas/img/captura.png" alt="Índice de la investigación Alternativas a Git y GitHub" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Documento Word · Investigación</span><span class="activity-number">19</span></div>
+                <h4>Alternativas</h4>
+                <p class="muted-copy">Objetivo: conocer otras opciones además de Git y GitHub. Se investigaron seis sistemas de control de versiones (Mercurial, Bazaar, Fossil, SVN, Perforce y TFVC) y seis plataformas de alojamiento (GitLab, Bitbucket, Codeberg, Gitea, Forgejo y GitLab CE), con sus ventajas y limitaciones.</p>
+                <ul class="activity-topics"><li>Control de versiones</li><li>Distribuidos / centralizados</li><li>GitLab</li><li>Bitbucket</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad19-alternativas/index.html">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="5">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad20-netacad-final/img/captura.png" alt="Captura del examen final de NetAcad aprobado con 93 por ciento" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Curso en línea · Cisco NetAcad</span><span class="activity-number">20</span></div>
+                <h4>NetAcad final</h4>
+                <p class="muted-copy">Objetivo: terminar el curso <em>JavaScript Essentials</em> de Cisco Networking Academy, que continúa la actividad 14. Se completaron la encuesta de fin de curso y el examen final, aprobado con 93%.</p>
+                <ul class="activity-topics"><li>Examen final: 93%</li><li>JavaScript Essentials</li><li>Curso completado</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad20-netacad-final/index.html">Vista previa ↗</a>
                 </div>
               </div>
             </article>

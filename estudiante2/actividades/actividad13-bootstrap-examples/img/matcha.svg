@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" width="400" height="225">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f7942"/><stop offset="1" stop-color="#2b1a12"/></linearGradient></defs>
+  <rect width="400" height="225" fill="url(#g)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="4" stroke-linecap="round">
+    <path d="M175 40c-10 12 10 20 0 34"/><path d="M200 32c-10 12 10 20 0 34"/><path d="M225 40c-10 12 10 20 0 34"/>
+  </g>
+  <ellipse cx="200" cy="178" rx="110" ry="16" fill="#f3ead8" opacity=".9"/>
+  <path d="M135 90h130l-12 72a20 20 0 0 1-20 16h-66a20 20 0 0 1-20-16z" fill="#f1f1e6"/>
+  <path d="M265 102c28 0 28 40-6 42" fill="none" stroke="#f1f1e6" stroke-width="10"/>
+  <ellipse cx="200" cy="90" rx="65" ry="10" fill="#9bbf5a"/>
+  <text x="200" y="214" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#fff">Matcha latte</text>
+</svg>

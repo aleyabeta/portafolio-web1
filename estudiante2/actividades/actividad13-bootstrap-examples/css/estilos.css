@@ -1,0 +1,90 @@
+/* Estilos propios de Café Aroma (sobre Bootstrap 5.3) */
+:root {
+  --cafe-oscuro: #2b1a12;
+  --cafe-medio: #6f4e37;
+  --cafe-claro: #d4a373;
+  --crema: #f6efe4;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.bg-cafe {
+  background-color: var(--cafe-oscuro) !important;
+}
+
+.navbar-brand img {
+  width: 28px;
+  height: 28px;
+}
+
+.hero {
+  background: linear-gradient(rgba(43, 26, 18, 0.75), rgba(43, 26, 18, 0.75)),
+    url("../img/cold-brew.png") center / cover no-repeat;
+  color: var(--crema);
+}
+
+.hero .lead {
+  color: #e9dccb;
+}
+
+.btn-cafe {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--cafe-medio);
+  --bs-btn-border-color: var(--cafe-medio);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #5a3e2b;
+  --bs-btn-hover-border-color: #5a3e2b;
+  --bs-btn-active-bg: #4a3223;
+  --bs-btn-active-border-color: #4a3223;
+}
+
+.btn-outline-crema {
+  --bs-btn-color: var(--crema);
+  --bs-btn-border-color: var(--crema);
+  --bs-btn-hover-color: var(--cafe-oscuro);
+  --bs-btn-hover-bg: var(--crema);
+  --bs-btn-hover-border-color: var(--crema);
+}
+
+.card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-img-top {
+  height: 225px;
+  object-fit: cover;
+}
+
+.precio {
+  color: var(--cafe-medio);
+  font-weight: bold;
+}
+
+[data-bs-theme="dark"] .precio {
+  color: var(--cafe-claro);
+}
+
+.bd-mode-toggle {
+  z-index: 1500;
+}
+
+.bd-mode-toggle .bi {
+  width: 1em;
+  height: 1em;
+}
+
+.bd-mode-toggle .dropdown-menu .active .bi {
+  display: block !important;
+}
+
+.bi {
+  vertical-align: -0.125em;
+  fill: currentColor;
+}

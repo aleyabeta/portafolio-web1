@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Mendoza | Referencias laborales</title>
+  <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-person-badge"></i> Ana Mendoza</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" 
+      aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Datos personales</a></li>
+          <li class="nav-item"><a class="nav-link" href="perfil.html">Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="experiencia.html">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="formacion.html">Formación</a></li>
+          <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="referencias.html">Referencias</a></li>
+        </ul>
+        <button id="btnTema" class="btn btn-sm btn-outline-light ms-lg-3"><i class="bi bi-moon"></i> Oscuro</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h1 class="titulo-seccion mb-4">Referencias laborales</h1>
+
+    <!-- ===== CARRUSEL DE TESTIMONIOS (Bootstrap) ===== -->
+    <section id="carruselTestimonios" class="carousel slide tarjeta p-5 mb-5 text-center" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <blockquote class="cita">"Ana es una profesional proactiva que siempre entrega a tiempo y con calidad."</blockquote>
+          <p class="fw-bold mb-0">— Ing. Carlos Rivera, Gerente de TI, TecnoSoluciones S.A.</p>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="cita">"Su dominio de JavaScript elevó el nivel técnico de todo el equipo."</blockquote>
+          <p class="fw-bold mb-0">— Lic. María Torres, Directora Creativa, Agencia Pixel</p>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="cita">"Responsable, ordenada y con gran capacidad de aprendizaje."</blockquote>
+          <p class="fw-bold mb-0">— Lic. Jorge Salazar, Jefe de Sistemas, Banco Regional</p>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carruselTestimonios" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded" aria-hidden="true"></span><span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carruselTestimonios" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded" aria-hidden="true"></span><span class="visually-hidden">Siguiente</span>
+      </button>
+    </section>
+
+    <div class="row g-4">
+      <!-- ===== LISTA DE REFERENCIAS (se agregan / eliminan con JS) ===== -->
+      <section class="col-lg-7">
+        <h2 class="h4 mb-3"><i class="bi bi-person-lines-fill"></i> Contactos de referencia</h2>
+        <div id="listaReferencias" class="vstack gap-3">
+          <div class="tarjeta p-3 d-flex justify-content-between align-items-center referencia">
+            <div><strong>Ing. Carlos Rivera</strong><br><small>Gerente de TI · TecnoSoluciones S.A. · +00 700 111 222</small></div>
+            <button class="btn btn-sm btn-outline-danger eliminar" aria-label="Eliminar referencia"><i class="bi bi-trash"></i></button>
+          </div>
+          <div class="tarjeta p-3 d-flex justify-content-between align-items-center referencia">
+            <div><strong>Lic. María Torres</strong><br><small>Directora Creativa · Agencia Pixel · +00 700 333 444</small></div>
+            <button class="btn btn-sm btn-outline-danger eliminar" aria-label="Eliminar referencia"><i class="bi bi-trash"></i></button>
+          </div>
+        </div>
+        <div id="sinReferencias" class="alert alert-info mt-3 d-none">No hay referencias registradas.</div>
+      </section>
+
+      <!-- ===== FORMULARIO PARA AGREGAR ===== -->
+      <section class="col-lg-5">
+        <div class="tarjeta p-4">
+          <h2 class="h5 mb-3"><i class="bi bi-plus-circle"></i> Agregar referencia</h2>
+          <form id="formReferencia">
+            <input id="refNombre" class="form-control mb-2" placeholder="Nombre completo" required>
+            <input id="refCargo" class="form-control mb-2" placeholder="Cargo y empresa" required>
+            <input id="refTelefono" class="form-control mb-3" placeholder="Teléfono" required>
+            <div class="form-check mb-3">
+              <input class="form-check-input" type="checkbox" id="refPrimero">
+              <label class="form-check-label" for="refPrimero">Insertar al inicio de la lista</label>
+            </div>
+            <button class="btn btn-success w-100" type="submit">Agregar</button>
+          </form>
+          <button id="btnVaciar" class="btn btn-outline-danger w-100 mt-2">Eliminar todas</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <button id="btnArriba" class="btn btn-warning rounded-circle" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+  <footer class="text-center py-3">© <span id="anio"></span> Ana Lucía Mendoza Vargas · Proyecto académico: Manipulación del DOM</footer>
+
+  <script src="../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/referencias.js"></script>
+</body>
+</html>

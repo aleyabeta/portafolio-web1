@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Mendoza | Formación académica</title>
+  <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-person-badge"></i> Ana Mendoza</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" 
+      aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Datos personales</a></li>
+          <li class="nav-item"><a class="nav-link" href="perfil.html">Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="experiencia.html">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="formacion.html">Formación</a></li>
+          <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="referencias.html">Referencias</a></li>
+        </ul>
+        <button id="btnTema" class="btn btn-sm btn-outline-light ms-lg-3"><i class="bi bi-moon"></i> Oscuro</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h1 class="titulo-seccion mb-4">Formación académica</h1>
+
+    <!-- ===== TABLA DE ESTUDIOS ===== -->
+    <section class="mb-5">
+      <div class="table-responsive">
+        <table class="table table-bordered align-middle text-center">
+          <caption>Estudios formales concluidos</caption>
+          <thead class="table-primary">
+            <tr><th>Nivel</th><th>Título</th><th>Institución</th><th>Año</th><th>Promedio</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Maestría</td><td>Ingeniería de Software</td><td>Universidad Nacional de Tecnología</td><td>2022</td><td>92/100</td></tr>
+            <tr><td>Licenciatura</td><td>Ingeniería de Sistemas</td><td>Universidad Nacional de Tecnología</td><td>2019</td><td>88/100</td></tr>
+            <tr><td>Bachillerato</td><td>Bachiller en Ciencias</td><td>Colegio San Martín</td><td>2013</td><td>90/100</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="row g-4">
+      <!-- ===== GALERÍA DE DIPLOMAS (imágenes + atributos) ===== -->
+      <section class="col-lg-7">
+        <div class="tarjeta p-4">
+          <h2 class="h4"><i class="bi bi-images"></i> Diplomas y certificados</h2>
+          <img id="imagenPrincipal" class="imagen-principal my-3" src="img/diploma1.svg" alt="Título de Maestría en Ingeniería de Software">
+          <p id="descripcionImagen" class="text-center fw-semibold">Título de Maestría en Ingeniería de Software</p>
+          <div class="row g-2" id="miniaturas">
+            <div class="col-4"><img class="miniatura seleccionada" src="img/diploma1.svg" alt="Título de Maestría en Ingeniería de Software"></div>
+            <div class="col-4"><img class="miniatura" src="img/diploma2.svg" alt="Título de Ingeniería de Sistemas"></div>
+            <div class="col-4"><img class="miniatura" src="img/diploma3.svg" alt="Certificado AWS Cloud Practitioner"></div>
+          </div>
+          <p class="small text-muted mt-3 mb-0">Atributo <code>src</code> actual: <code id="srcActual">img/diploma1.svg</code></p>
+        </div>
+      </section>
+
+      <!-- ===== CURSOS (list-group con enlaces y atributos) ===== -->
+      <section class="col-lg-5">
+        <h2 class="h4"><i class="bi bi-award"></i> Cursos complementarios</h2>
+        <ol class="list-group list-group-numbered" id="listaCursos">
+          <li class="list-group-item d-flex justify-content-between align-items-start" data-horas="40">
+            <div class="ms-2 me-auto"><div class="fw-bold">JavaScript Avanzado</div>Plataforma Aprende Online</div>
+            <span class="badge text-bg-primary rounded-pill">2023</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-start" data-horas="25">
+            <div class="ms-2 me-auto"><div class="fw-bold">AWS Cloud Practitioner</div>Amazon Web Services</div>
+            <span class="badge text-bg-primary rounded-pill">2022</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-start" data-horas="60">
+            <div class="ms-2 me-auto"><div class="fw-bold">Scrum Fundamentals</div>Instituto de Agilidad</div>
+            <span class="badge text-bg-primary rounded-pill">2021</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-start" data-horas="30">
+            <div class="ms-2 me-auto"><div class="fw-bold">Accesibilidad Web (WCAG)</div>Comunidad A11y</div>
+            <span class="badge text-bg-primary rounded-pill">2020</span>
+          </li>
+        </ol>
+        <div class="form-check form-switch mt-3">
+          <input class="form-check-input" type="checkbox" id="switchHoras">
+          <label class="form-check-label" for="switchHoras">Mostrar horas de cada curso</label>
+        </div>
+        <p class="mt-2">Total de horas de capacitación: <strong id="totalHoras">0</strong></p>
+      </section>
+    </div>
+  </main>
+
+  <button id="btnArriba" class="btn btn-warning rounded-circle" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+  <footer class="text-center py-3">© <span id="anio"></span> Ana Lucía Mendoza Vargas · Proyecto académico: Manipulación del DOM</footer>
+
+  <script src="../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/formacion.js"></script>
+</body>
+</html>

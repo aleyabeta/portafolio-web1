@@ -55,3 +55,12 @@
 [hidden] { display: none !important; }
 @media (max-width: 767px) { .search-wrap { max-width: none; flex-basis: 100%; } }
 @media (prefers-reduced-motion: reduce) { .filter-button { transition: none; } }
+
+/* Evidencias (capturas de cursos y mapas) */
+.evidence-card { margin: 0; height: 100%; display: flex; align-items: center; gap: 16px; padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+.evidence-score { font: 800 1.9rem/1 ui-monospace, monospace; color: #42d5ad; min-width: 5ch; }
+.evidence-card figcaption strong { display: block; }
+.evidence-card figcaption span { color: var(--muted); font-size: .86rem; }
+.evidence-shot { margin: 0; }
+.evidence-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.evidence-shot figcaption { color: var(--muted); font-size: .84rem; margin-top: 8px; }

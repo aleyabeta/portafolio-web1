@@ -19,6 +19,7 @@
           <li class="nav-item"><a class="nav-link" href="../index.html#integrantes">Inicio grupal</a></li>
           <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
           <li class="nav-item"><a class="nav-link" href="#unidad-1">Unidad 1</a></li>
+          <li class="nav-item"><a class="nav-link" href="#unidad-2">Unidad 2</a></li>
           <li class="nav-item"><button id="tema" class="btn btn-outline-secondary btn-sm theme-button" type="button" aria-pressed="false">Modo claro</button></li>
         </ul>
       </div>
@@ -31,8 +32,8 @@
         <div class="col-lg-8">
           <p class="eyebrow"><span class="status-dot"></span> ESTUDIANTE 02 · PORTAFOLIO INDIVIDUAL</p>
           <h1>Josue Carlos <span class="gradient-text">Soliz.</span></h1>
-          <p class="lead hero-description">Mi recorrido por Desarrollo Web I: los fundamentos de Internet y la web, el alojamiento de sitios y los servidores que hacen funcionar los servicios en línea.</p>
-          <a href="#unidad-1" class="btn btn-accent btn-lg">Ver mis actividades ↓</a>
+          <p class="lead hero-description">Mi recorrido por Desarrollo Web I: desde los fundamentos de Internet, el hosting y los servidores, hasta mis primeras páginas construidas con HTML y CSS.</p>
+          <a href="#actividades" class="btn btn-accent btn-lg">Ver mis actividades ↓</a>
           <a href="#sobre-mi" class="btn btn-quiet btn-lg">Sobre mí</a>
           <p class="hero-meta mt-4 mb-0">Ingeniería de Sistemas Informáticos · Univalle Santa Cruz · 2026</p>
         </div>
@@ -53,14 +54,14 @@
           <div class="col-lg-6">
             <p class="eyebrow">01 / SOBRE MÍ</p>
             <h2>Entender cómo funciona la web.</h2>
-            <p class="muted-copy mb-0">Soy estudiante de Ingeniería de Sistemas Informáticos. En este portafolio reúno, organizadas por unidad, las tareas que realicé en Desarrollo Web I: informes, presentaciones, infografías y cuestionarios.</p>
+            <p class="muted-copy mb-0">Soy estudiante de Ingeniería de Sistemas Informáticos. En este portafolio reúno, organizadas por unidad, las tareas que realicé en Desarrollo Web I: informes, presentaciones, infografías, cuestionarios y prácticas de HTML y CSS.</p>
           </div>
           <div class="col-lg-6">
             <div class="row row-cols-2 g-3">
               <div class="col"><div class="tech"><span class="tech-icon html-color">www</span><div><strong>Internet y web</strong><small>IP, DNS y navegadores</small></div></div></div>
-              <div class="col"><div class="tech"><span class="tech-icon css-color">☁</span><div><strong>Hosting</strong><small>Dedicado y VPS</small></div></div></div>
-              <div class="col"><div class="tech"><span class="tech-icon js-color">✉</span><div><strong>Servidores</strong><small>Correo, proxy, DHCP…</small></div></div></div>
-              <div class="col"><div class="tech"><span class="tech-icon git-color">?</span><div><strong>Cuestionarios</strong><small>Repaso de la unidad</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon git-color">☁</span><div><strong>Hosting y servidores</strong><small>VPS, dedicado, correo…</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon html-color">&lt;/&gt;</span><div><strong>HTML</strong><small>Tablas y formularios</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon css-color">#</span><div><strong>CSS</strong><small>Reglas, cajas y color</small></div></div></div>
             </div>
           </div>
         </div>
@@ -70,19 +71,32 @@
     <section id="actividades" class="container units-section">
       <p class="eyebrow">02 / MI TRABAJO</p>
       <h2>Mis actividades.</h2>
-      <p class="muted-copy">Cada tarjeta muestra una captura del trabajo; en “Vista previa” se abre la actividad completa para leerla en el navegador o descargarla en su formato original.</p>
+      <p class="muted-copy">Cada tarjeta muestra una captura del trabajo. Con “Vista previa” se abre la actividad completa: las páginas web se ven funcionando y los documentos se pueden leer en el navegador o descargar.</p>
 
-      <div id="unidad-1">
+      <div class="activity-toolbar">
+        <div class="filters" role="group" aria-label="Filtrar por unidad">
+          <button type="button" class="filter-button active" data-filter="todas" aria-pressed="true">Todas</button>
+          <button type="button" class="filter-button" data-filter="1" aria-pressed="false">Unidad 1</button>
+          <button type="button" class="filter-button" data-filter="2" aria-pressed="false">Unidad 2</button>
+        </div>
+        <div class="search-wrap">
+          <label class="visually-hidden" for="buscar">Buscar actividades</label>
+          <input class="form-control" id="buscar" type="search" placeholder="Buscar actividades..." autocomplete="off">
+        </div>
+      </div>
+      <p class="results-label" id="resultados" role="status" aria-live="polite"></p>
+
+      <div id="unidad-1" class="unit-block" data-unidad="1">
         <div class="unit-header">
           <div>
             <span class="unit-badge">UNIDAD 1</span>
             <h3>Internet, hosting y servidores</h3>
           </div>
-          <span class="unit-count">4 actividades</span>
+          <span class="unit-count" data-total>4 actividades</span>
         </div>
 
         <div class="row row-cols-1 row-cols-md-2 g-4">
-          <div class="col">
+          <div class="col activity-item" data-unidad="1">
             <article class="activity-card">
               <div class="activity-media"><img src="actividades/actividad01-internet-y-web/img/captura.png" alt="Primera página del documento Internet y Web" loading="lazy"></div>
               <div class="activity-content">
@@ -98,7 +112,7 @@
             </article>
           </div>
 
-          <div class="col">
+          <div class="col activity-item" data-unidad="1">
             <article class="activity-card">
               <div class="activity-media"><img src="actividades/actividad02-tipos-de-hosting/img/captura.png" alt="Infografía sobre el hosting dedicado" loading="lazy"></div>
               <div class="activity-content">
@@ -113,7 +127,7 @@
             </article>
           </div>
 
-          <div class="col">
+          <div class="col activity-item" data-unidad="1">
             <article class="activity-card">
               <div class="activity-media landscape"><img src="actividades/actividad03-tipos-de-servidores/img/captura.png" alt="Primera diapositiva de la presentación Servidor de Correo" loading="lazy"></div>
               <div class="activity-content">
@@ -129,7 +143,7 @@
             </article>
           </div>
 
-          <div class="col">
+          <div class="col activity-item" data-unidad="1">
             <article class="activity-card">
               <div class="activity-media"><img src="actividades/actividad04-resolucion-de-cuestionarios/img/captura.png" alt="Primera página de la resolución de cuestionarios" loading="lazy"></div>
               <div class="activity-content">
@@ -145,10 +159,105 @@
           </div>
         </div>
       </div>
+
+      <div id="unidad-2" class="unit-block" data-unidad="2">
+        <div class="unit-header">
+          <div>
+            <span class="unit-badge">UNIDAD 2</span>
+            <h3>HTML y CSS</h3>
+          </div>
+          <span class="unit-count" data-total>5 actividades</span>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col activity-item" data-unidad="2">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad05-tablas-formularios/img/captura.png" alt="Captura de la práctica de tablas y formularios" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Página web · HTML</span><span class="activity-number">05</span></div>
+                <h4>Práctica table-forms</h4>
+                <p class="muted-copy">Objetivo: aprender a crear tablas y formularios en HTML. Se armó una tabla que combina celdas con <code>colspan</code> y <code>rowspan</code>, un formulario con campos de texto, área de texto y lista desplegable, y una tabla que muestra y explica cada tipo de <code>input</code>.</p>
+                <ul class="activity-topics"><li>table</li><li>colspan / rowspan</li><li>form</li><li>Tipos de input</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad05-tablas-formularios/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="2">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad06-css-style/img/captura.png" alt="Captura de la práctica CSS y style" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Página web · CSS</span><span class="activity-number">06</span></div>
+                <h4>CSS y style</h4>
+                <p class="muted-copy">Objetivo: aplicar estilos con CSS de dos formas: en línea con el atributo <code>style</code> e internos con la etiqueta <code>&lt;style&gt;</code>. Se usaron selectores de etiqueta, de <code>id</code> y de clase para dar color a chistes de informática y a tablas.</p>
+                <ul class="activity-topics"><li>Atributo style</li><li>Etiqueta &lt;style&gt;</li><li>Selectores id y clase</li><li>color / background-color</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad06-css-style/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="2">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad07-css-archivo-externo/img/captura.png" alt="Captura de la práctica de CSS con archivo externo" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Página web · CSS</span><span class="activity-number">07</span></div>
+                <h4>CSS práctica: archivo externo y más reglas</h4>
+                <p class="muted-copy">Objetivo: separar el diseño del contenido con una hoja de estilos externa enlazada mediante <code>&lt;link&gt;</code>. Se aplicaron más reglas de texto: familia de fuente, tamaño, estilo y peso, en una ficha biográfica.</p>
+                <ul class="activity-topics"><li>&lt;link&gt;</li><li>Archivo .css</li><li>font-family</li><li>font-size / font-style / font-weight</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad07-css-archivo-externo/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="2">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad08-modelo-de-cajas/img/captura.png" alt="Captura de los ejemplos del modelo de cajas" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Página web · CSS</span><span class="activity-number">08</span></div>
+                <h4>Modelo de cajas: ejemplos</h4>
+                <p class="muted-copy">Objetivo: entender el modelo de cajas de CSS. Se crearon cajas con <code>margin</code>, <code>padding</code>, <code>border</code>, ancho y alto, y se compararon las posiciones <code>relative</code> y <code>absolute</code>.</p>
+                <ul class="activity-topics"><li>margin</li><li>padding</li><li>border</li><li>position</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad08-modelo-de-cajas/index.html" target="_blank" rel="noopener">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col activity-item" data-unidad="2">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad09-actividad-programada/img/captura.png" alt="Captura de la actividad programada fuera de horario" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Investigación + 3 páginas web</span><span class="activity-number">09</span></div>
+                <h4>Actividad programada fuera de horario</h4>
+                <p class="muted-copy">Objetivo: investigar cómo el color, la tipografía y la iconografía mejoran una interfaz. Incluye un documento de investigación y tres páginas de ejemplo hechas con HTML y CSS.</p>
+                <ul class="activity-topics"><li>Color</li><li>Tipografía</li><li>Iconografía</li><li>Font Awesome</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad09-actividad-programada/index.html">Vista previa ↗</a>
+                  <a class="btn btn-quiet btn-sm" href="actividades/actividad09-actividad-programada/archivos/investigacion-color-tipografia-iconografia.docx" download>Descargar .docx</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div id="sin-resultados" class="empty-state" hidden>
+        <h3 class="h5">No se encontraron actividades.</h3>
+        <p class="muted-copy">Prueba con otra palabra o muestra todas las unidades.</p>
+        <button id="limpiar" type="button" class="btn btn-quiet">Ver todas</button>
+      </div>
     </section>
   </main>
   <footer class="site-footer"><div class="container d-flex flex-column flex-sm-row justify-content-between gap-2 py-4"><span>© 2026 DevPortfolio · Josue Carlos Soliz</span><a class="profile-link" href="../index.html#integrantes">Portafolio grupal ↑</a></div></footer>
   <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="../js/script.js"></script>
+  <script src="portafolio.js"></script>
 </body>
 </html>

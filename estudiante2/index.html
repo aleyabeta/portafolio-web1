@@ -3,17 +3,152 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portafolio de Nombre del compañero | DevPortfolio</title>
+  <meta name="description" content="Portafolio individual de Josue Carlos Soliz para Desarrollo Web I.">
+  <title>Josue Carlos Soliz | DevPortfolio</title>
   <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="portafolio.css">
 </head>
 <body>
-  <main class="container placeholder-section">
-    <p class="eyebrow">JOSUE CUARLOS SOLIZ · DESARROLLO WEB I</p>
-    <h1>Josue Carlos Soliz</h1>
-    <p class="muted-copy">Portafolio individual en construcción. Las actividades se incorporarán en los próximos sprints.</p>
-    <div><a class="btn btn-accent" href="../index.html#integrantes">Volver al inicio</a></div>
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-md container py-3" aria-label="Navegación principal">
+      <a class="navbar-brand fw-bold" href="../index.html"><span class="brand-mark">&lt;/&gt;</span> Dev<span class="accent">Portfolio</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-md-center gap-md-3">
+          <li class="nav-item"><a class="nav-link" href="../index.html#integrantes">Inicio grupal</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#unidad-1">Unidad 1</a></li>
+          <li class="nav-item"><button id="tema" class="btn btn-outline-secondary btn-sm theme-button" type="button" aria-pressed="false">Modo claro</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section id="inicio" class="container individual-hero">
+      <a class="profile-link back-link" href="../index.html#integrantes">← Volver al portafolio grupal</a>
+      <div class="row align-items-center g-4 g-lg-5 mt-1">
+        <div class="col-lg-8">
+          <p class="eyebrow"><span class="status-dot"></span> ESTUDIANTE 02 · PORTAFOLIO INDIVIDUAL</p>
+          <h1>Josue Carlos <span class="gradient-text">Soliz.</span></h1>
+          <p class="lead hero-description">Mi recorrido por Desarrollo Web I: los fundamentos de Internet y la web, el alojamiento de sitios y los servidores que hacen funcionar los servicios en línea.</p>
+          <a href="#unidad-1" class="btn btn-accent btn-lg">Ver mis actividades ↓</a>
+          <a href="#sobre-mi" class="btn btn-quiet btn-lg">Sobre mí</a>
+          <p class="hero-meta mt-4 mb-0">Ingeniería de Sistemas Informáticos · Univalle Santa Cruz · 2026</p>
+        </div>
+        <div class="col-lg-4">
+          <div class="identity-panel text-center">
+            <div class="identity-avatar mx-auto" aria-hidden="true">JS</div>
+            <p class="eyebrow mt-4 mb-2">DESARROLLO WEB I</p>
+            <h2 class="h5 mb-2">Estudiante de Sistemas</h2>
+            <p class="muted-copy mb-0">Docente: Edwin Aguilar Verduguez</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section-band">
+      <div class="container py-5">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <p class="eyebrow">01 / SOBRE MÍ</p>
+            <h2>Entender cómo funciona la web.</h2>
+            <p class="muted-copy mb-0">Soy estudiante de Ingeniería de Sistemas Informáticos. En este portafolio reúno, organizadas por unidad, las tareas que realicé en Desarrollo Web I: informes, presentaciones, infografías y cuestionarios.</p>
+          </div>
+          <div class="col-lg-6">
+            <div class="row row-cols-2 g-3">
+              <div class="col"><div class="tech"><span class="tech-icon html-color">www</span><div><strong>Internet y web</strong><small>IP, DNS y navegadores</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon css-color">☁</span><div><strong>Hosting</strong><small>Dedicado y VPS</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon js-color">✉</span><div><strong>Servidores</strong><small>Correo, proxy, DHCP…</small></div></div></div>
+              <div class="col"><div class="tech"><span class="tech-icon git-color">?</span><div><strong>Cuestionarios</strong><small>Repaso de la unidad</small></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="actividades" class="container units-section">
+      <p class="eyebrow">02 / MI TRABAJO</p>
+      <h2>Mis actividades.</h2>
+      <p class="muted-copy">Cada tarjeta muestra una captura del trabajo; en “Vista previa” se abre la actividad completa para leerla en el navegador o descargarla en su formato original.</p>
+
+      <div id="unidad-1">
+        <div class="unit-header">
+          <div>
+            <span class="unit-badge">UNIDAD 1</span>
+            <h3>Internet, hosting y servidores</h3>
+          </div>
+          <span class="unit-count">4 actividades</span>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad01-internet-y-web/img/captura.png" alt="Primera página del documento Internet y Web" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Documento Word</span><span class="activity-number">01</span></div>
+                <h4>Internet y Web</h4>
+                <p class="muted-copy">Páginas web, sistemas web y navegadores: cómo un dominio se traduce a una dirección IP mediante DNS, ejemplos de sistemas web y los distintos tipos de páginas.</p>
+                <ul class="activity-topics"><li>Direcciones IP</li><li>DNS y nslookup</li><li>Sistemas web</li><li>Tipos de páginas</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad01-internet-y-web/index.html">Vista previa ↗</a>
+                  <a class="btn btn-quiet btn-sm" href="actividades/actividad01-internet-y-web/archivos/internet-y-web.docx" download>Descargar .docx</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad02-tipos-de-hosting/img/captura.png" alt="Infografía sobre el hosting dedicado" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">2 PDF · Informe e infografía</span><span class="activity-number">02</span></div>
+                <h4>Tipos de hosting</h4>
+                <p class="muted-copy">Informe grupal que compara el hosting dedicado y el VPS (funcionamiento, características, ventajas y desventajas), acompañado de una infografía sobre el hosting dedicado.</p>
+                <ul class="activity-topics"><li>Hosting dedicado</li><li>VPS</li><li>Ventajas y desventajas</li><li>Proveedores</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad02-tipos-de-hosting/index.html">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="activity-card">
+              <div class="activity-media landscape"><img src="actividades/actividad03-tipos-de-servidores/img/captura.png" alt="Primera diapositiva de la presentación Servidor de Correo" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">Presentación PowerPoint</span><span class="activity-number">03</span></div>
+                <h4>Tipos de servidores</h4>
+                <p class="muted-copy">Presentación grupal sobre el servidor de correo electrónico: qué es, cómo envía y entrega los mensajes mediante un MTA y cómo usa los registros MX del DNS.</p>
+                <ul class="activity-topics"><li>Servidor de correo</li><li>MTA</li><li>Registros MX</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad03-tipos-de-servidores/index.html">Vista previa ↗</a>
+                  <a class="btn btn-quiet btn-sm" href="actividades/actividad03-tipos-de-servidores/archivos/tipos-de-servidores.pptx" download>Descargar .pptx</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="activity-card">
+              <div class="activity-media"><img src="actividades/actividad04-resolucion-de-cuestionarios/img/captura.png" alt="Primera página de la resolución de cuestionarios" loading="lazy"></div>
+              <div class="activity-content">
+                <div class="activity-top"><span class="activity-tag">PDF</span><span class="activity-number">04</span></div>
+                <h4>Resolución de cuestionarios</h4>
+                <p class="muted-copy">Respuestas a los cuestionarios de la unidad sobre los distintos tipos de servidores y servicios de red.</p>
+                <ul class="activity-topics"><li>Autenticación</li><li>Virtualización</li><li>VPN</li><li>Proxy</li><li>Correo</li><li>Clúster</li><li>Almacenamiento</li><li>DHCP</li><li>Base de datos</li></ul>
+                <div class="activity-actions">
+                  <a class="btn btn-accent btn-sm" href="actividades/actividad04-resolucion-de-cuestionarios/index.html">Vista previa ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+  <footer class="site-footer"><div class="container d-flex flex-column flex-sm-row justify-content-between gap-2 py-4"><span>© 2026 DevPortfolio · Josue Carlos Soliz</span><a class="profile-link" href="../index.html#integrantes">Portafolio grupal ↑</a></div></footer>
+  <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="../js/script.js"></script>
 </body>
 </html>

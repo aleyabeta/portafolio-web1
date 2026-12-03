@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Chistes</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 30px;
+        background-color: #f4f4f4;
+    }
+ 
+    table {
+        border-collapse: collapse;
+        width: 60%;
+        margin-bottom: 30px;
+    }
+ 
+    td {
+        border: 1px solid #333;
+        padding: 10px;
+        text-align: center;
+    }
+ 
+    /* --- Párrafos con chistes: seleccionando por id --- */
+    #chiste1 {
+        color: #ffffff;
+        background-color: #2196F3;
+        padding: 10px;
+    }
+ 
+    #chiste2 {
+        color: #ffffff;
+        background-color: #4CAF50;
+        padding: 10px;
+    }
+ 
+    #chiste3 {
+        color: #333333;
+        background-color: #FFEB3B;
+        padding: 10px;
+    }
+ 
+    /* --- Hipervínculos: seleccionando por clase --- */
+    .enlace {
+        color: #E91E63;
+        font-weight: bold;
+        text-decoration: none;
+    }
+ 
+    .enlace:hover {
+        text-decoration: underline;
+    }
+ 
+    /* --- Lista de lenguajes: por id y clase --- */
+    .lenguaje {
+        font-size: 18px;
+        font-family: "Courier New", monospace;
+    }
+ 
+    #python {
+        color: #FFD43B;
+        background-color: #306998;
+    }
+ 
+    #java {
+        color: #ffffff;
+        background-color: #f89820;
+    }
+ 
+    #csharp {
+        color: #ffffff;
+        background-color: #9B4F96;
+    }
+</style>
+</head>
+<body>
+ 
+    <h2>Tabla de chistes</h2>
+    <table>
+        <tr>
+            <td>- ¿Qué le dice un Bit al otro?
+            - Nos vemos en el bus</td>
+            <td>- ¿En qué se parecen Batman y Microsoft?
+            - En que ambos luchan contra el pingüino</td>
+            <td>- Solo hay 10 tipos de persona, las que saben binario y las que no.</td>
+        </tr>
+        <tr>
+            <td>- ¿Qué son 8 hobbits?
+- Un hobyte.</td>
+            <td>- ¿Qué le dice un profesor de física a su alumno?
+- No te preocupes, es solo una cuestión de gravedad.</td>
+            <td>- ¿Por qué no se puede jugar al fútbol en el espacio?
+- Porque no hay gravedad para meter goles.  </td>
+        </tr>
+    </table>
+ 
+    <h2>Chistes en párrafos</h2>
+    <p id="chiste1">- Te contaría un chiste sobre UDP, pero puede que no lo pilles.</p>
+    <p id="chiste2">- Error, no hay teclado.
+- Pulse F1 para continuar.</p>
+    <p id="chiste3">Dos informáticos hablando:
+- No te vas a imaginar lo que me ha pasado hoy. Una chica se me ha acercado</p>
+ 
+    <h2>Hipervínculos</h2>
+    <a class="enlace" href="https://www.google.com">Ir a Google</a><br>
+    <a class="enlace" href="https://www.wikipedia.org">Ir a Wikipedia</a>
+ 
+    <h2>Lenguajes de programación</h2>
+    <ul>
+        <li id="python" class="lenguaje">Python</li>
+        <li id="java" class="lenguaje">Java</li>
+        <li id="csharp" class="lenguaje">C#</li>
+    </ul>
+ 
+</body>
+</html>

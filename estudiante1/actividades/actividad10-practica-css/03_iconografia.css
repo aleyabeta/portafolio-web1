@@ -1,0 +1,26 @@
+body {
+  background-color: #f2f2f2;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.tarjeta {
+  background-color: white;
+  width: 350px;
+  padding: 30px;
+  margin: 60px auto;
+}
+
+.icono {
+  font-size: 60px;
+  color: #1565c0;
+}
+
+p {
+  font-size: 18px;
+}
+
+p .material-icons {
+  vertical-align: middle;
+  color: #1565c0;
+}

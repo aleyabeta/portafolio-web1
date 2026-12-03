@@ -39,8 +39,9 @@ function crearTarjeta(actividad) {
   superior.append(elemento('span', 'activity-tag', actividad.categoria), elemento('span', 'activity-number', String(actividad.id).padStart(2, '0')));
   const acciones = elemento('div', 'activity-actions');
   if (!actividad.pendiente && actividad.enlace) {
-    const enlace = elemento('a', 'btn btn-accent btn-sm', 'Ver actividad ↗');
+    const enlace = elemento('a', 'btn btn-accent btn-sm', actividad.categoria === 'Investigación' ? 'Ver documento ↗' : 'Ver actividad ↗');
     enlace.href = actividad.enlace;
+    if (actividad.categoria === 'Investigación') { enlace.target = '_blank'; enlace.rel = 'noopener'; }
     acciones.append(enlace);
   } else {
     acciones.append(elemento('span', 'activity-pending', 'Vista previa pendiente'));
@@ -60,7 +61,7 @@ function renderizar() {
   });
   lista.replaceChildren(...visibles.map(crearTarjeta));
   sinResultados.hidden = visibles.length !== 0;
-  resultados.textContent = `${visibles.length} ${visibles.length === 1 ? 'tarjeta' : 'tarjetas'} · ${visibles.filter(a => a.pendiente).length} pendientes de incorporar`;
+  resultados.textContent = `${visibles.length} ${visibles.length === 1 ? 'actividad' : 'actividades'} de ${actividades.length}`;
 }
 
 function seleccionarCategoria(categoria) {

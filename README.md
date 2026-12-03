@@ -1,34 +1,86 @@
 # DevPortfolio — Desarrollo Web I
 
-Portafolio académico grupal de Ingeniería en Sistemas, Univalle Santa Cruz, 2026.
+## Descripción del proyecto
+
+DevPortfolio es un portafolio web académico grupal desarrollado como proyecto final de la asignatura Desarrollo Web I, de la carrera de Ingeniería en Sistemas de Univalle Santa Cruz, gestión 2026.
+
+El sitio reúne las prácticas, investigaciones, informes, presentaciones y proyectos realizados durante el semestre. Su objetivo es evidenciar los conocimientos adquiridos en desarrollo web y trabajo colaborativo mediante Git y GitHub.
 
 ## Integrantes
-- Alejandro Yabeta — estudiante 1.
-- Josue Soliz — estudiante 2.
 
-## Tecnologías
-HTML5, CSS3, JavaScript y Bootstrap 5.3.6 (archivos locales). Git y GitHub para el control de versiones.
+| Estudiante | Portafolio individual |
+| --- | --- |
+| Alejandro Yabeta | [Ver portafolio](estudiante1/index.html) |
+| Josue Carlos Soliz | [Ver portafolio](estudiante2/index.html) |
+
+**Docente:** Edwin Aguilar Verduguez.
+
+## Tecnologías utilizadas
+
+- HTML5: estructura y contenido de las páginas.
+- CSS3: estilos y diseño adaptable.
+- JavaScript: interactividad, filtros, búsqueda de actividades y cambio de tema.
+- Bootstrap 5.3.6: componentes y diseño adaptable, con archivos locales en el portafolio principal.
+- Git y GitHub: control de versiones y desarrollo colaborativo.
+
+## Contenido del portafolio
+
+- Página principal con información de la asignatura y acceso a los portafolios individuales.
+- Portafolio de Alejandro Yabeta, con actividades organizadas por categorías.
+- Portafolio de Josue Carlos Soliz, con actividades organizadas en cinco unidades de aprendizaje.
+- Actividades sobre Internet, hosting, servidores, HTML, CSS, Bootstrap, JavaScript, Git y GitHub, según el trabajo de cada integrante.
+- Tarjetas de actividades con título, descripción, capturas de pantalla y acceso a los trabajos originales.
+- Búsqueda y filtros de actividades, navegación entre páginas y modo claro y oscuro.
+
+## Estructura del proyecto
+
+```text
+portafolio-web1/
+├── index.html
+├── README.md
+├── bootstrap/
+├── css/
+│   └── estilos.css
+├── js/
+│   └── script.js
+├── estudiante1/
+│   ├── index.html
+│   ├── actividades.js
+│   ├── portafolio.css
+│   ├── portafolio.js
+│   └── actividades/
+└── estudiante2/
+    ├── index.html
+    ├── portafolio.css
+    ├── portafolio.js
+    └── actividades/
+```
 
 ## Ejecución local
-Abrir `index.html` desde el navegador o mediante un servidor local (por ejemplo, Live Server en Visual Studio Code). No requiere instalación de paquetes ni CDN.
 
-## Organización
-- `index.html`: página principal.
-- `css/`, `js/`: estilos y funcionalidades compartidos.
-- `bootstrap/`: distribución local de Bootstrap.
-- `estudiante1/`, `estudiante2/`: portafolios individuales y sus actividades.
+1. Clonar el repositorio:
 
-## Flujo colaborativo
-Cada estudiante trabaja en su propia rama. Al cerrar un sprint, subir sus commits y abrir un Pull Request hacia `main` para revisión e integración.
+   ```bash
+   git clone https://github.com/aleyabeta/portafolio-web1.git
+   ```
 
-## Estado del proyecto
-- [x] Sprint 1: página principal y estructura inicial.
-- [x]Sprint 2: portafolios individuales.
-- [x]] Sprint 3: incorporación de actividades y capturas reales.
+2. Abrir la carpeta `portafolio-web1` en Visual Studio Code.
+3. Abrir el archivo `index.html` con Live Server o directamente desde el navegador.
 
+No es necesario instalar paquetes para ejecutar el portafolio principal.
 
-## Sitio publicado
-Pendiente de configurar GitHub Pages y añadir la URL real.
+## Trabajo colaborativo
 
-## Entrega
-3 de diciembre de 2026.
+El proyecto se desarrolla en un único repositorio de GitHub. Cada integrante es responsable de su portafolio individual y registra sus aportes mediante commits en su rama de trabajo. Los cambios se integran en la rama `main` mediante pull requests.
+
+## Enlaces del proyecto
+
+- **Repositorio de GitHub:** [aleyabeta/portafolio-web1](https://github.com/aleyabeta/portafolio-web1)
+- **GitHub Pages:** [DevPortfolio](https://aleyabeta.github.io/portafolio-web1/) (dirección prevista, pendiente de confirmar la publicación).
+
+## Información académica
+
+- Universidad: Univalle Santa Cruz.
+- Carrera: Ingeniería en Sistemas.
+- Asignatura: Desarrollo Web I.
+- Fecha de entrega: 3 de diciembre de 2026.

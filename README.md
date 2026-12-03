@@ -23,10 +23,9 @@ Cada estudiante trabaja en su propia rama. Al cerrar un sprint, subir sus commit
 
 ## Estado del proyecto
 - [x] Sprint 1: página principal y estructura inicial.
-- [ ] Sprint 2: portafolios individuales.
-- [ ] Sprint 3: incorporación de actividades y capturas reales.
-- [ ] Sprint 4: revisión y pruebas.
-- [ ] Sprint 5: publicación y documentación final.
+- [x]Sprint 2: portafolios individuales.
+- [x]] Sprint 3: incorporación de actividades y capturas reales.
+
 
 ## Sitio publicado
 Pendiente de configurar GitHub Pages y añadir la URL real.
